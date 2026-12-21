@@ -1,215 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta name="google-site-verification" content="qoj_JNz9POgwLyNgLTT-rXymRMesp933MZTc9oU2174" />
+<meta name="google-site-verification" content="qoj_JNz9POgwLyNgLTT-rXymRMesp933MZTc9oU2174">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SecureGuard helps users monitor account security events, login activity and connected device status.">
+<title>SecureGuard | Cybersecurity Monitoring</title>
 
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>SecureGuard | Loading</title>
-
-    <style>
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-
-            min-height: 100vh;
-
-            display: flex;
-
-            align-items: center;
-
-            justify-content: center;
-
-            font-family: Arial, Helvetica, sans-serif;
-
-            background:
-                radial-gradient(
-                    circle at top left,
-                    #1e3a8a 0%,
-                    transparent 35%
-                ),
-                radial-gradient(
-                    circle at bottom right,
-                    #0f766e 0%,
-                    transparent 30%
-                ),
-                #0f172a;
-
-            color: white;
-        }
-
-        .loader {
-            text-align: center;
-
-            padding: 30px;
-        }
-
-        .shield {
-            width: 90px;
-
-            height: 90px;
-
-            margin: 0 auto 20px;
-
-            border-radius: 24px;
-
-            background: #2563eb;
-
-            display: flex;
-
-            align-items: center;
-
-            justify-content: center;
-
-            font-size: 52px;
-
-            box-shadow:
-                0 15px 40px rgba(37, 99, 235, 0.35);
-
-            animation: pulse 1.4s ease-in-out infinite;
-        }
-
-        h1 {
-            margin: 0;
-
-            font-size: 38px;
-
-            letter-spacing: 0.5px;
-        }
-
-        .subtitle {
-            margin-top: 8px;
-
-            color: #94a3b8;
-
-            font-size: 11px;
-
-            letter-spacing: 2px;
-        }
-
-        .spinner {
-            width: 44px;
-
-            height: 44px;
-
-            margin: 32px auto 18px;
-
-            border: 4px solid #334155;
-
-            border-top: 4px solid #2563eb;
-
-            border-radius: 50%;
-
-            animation: spin 1s linear infinite;
-        }
-
-        .loading-text {
-            color: #cbd5e1;
-
-            font-size: 13px;
-
-            letter-spacing: 0.3px;
-        }
-
-        .status {
-            margin-top: 22px;
-
-            display: inline-block;
-
-            padding: 7px 13px;
-
-            border: 1px solid #1d4ed8;
-
-            border-radius: 20px;
-
-            background: rgba(37, 99, 235, 0.12);
-
-            color: #bfdbfe;
-
-            font-size: 11px;
-        }
-
-        @keyframes spin {
-
-            to {
-                transform: rotate(360deg);
-            }
-
-        }
-
-        @keyframes pulse {
-
-            0%, 100% {
-                transform: scale(1);
-            }
-
-            50% {
-                transform: scale(1.06);
-            }
-
-        }
-
-    </style>
-
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#081326;color:#e5eefb;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;border-bottom:1px solid #1e3554}
+.brand{font-size:24px;font-weight:bold;color:#67e8f9}
+nav a{color:#dbeafe;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#67e8f9}
+.hero{max-width:1100px;margin:auto;padding:100px 25px 85px;text-align:center}
+.eyebrow{color:#67e8f9;letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.12;margin:20px 0}
+h1 span{color:#67e8f9}
+.hero p{max-width:720px;margin:auto;color:#a9bdd5;font-size:17px}
+.actions{margin-top:32px}
+.btn{display:inline-block;padding:13px 25px;margin:7px;border-radius:8px;text-decoration:none;font-weight:bold}
+.primary{background:#0891b2;color:white}
+.secondary{border:1px solid #45617f;color:#e5eefb}
+.section{max-width:1100px;margin:auto;padding:55px 25px}
+.section h2{text-align:center;font-size:30px}
+.section-intro{text-align:center;color:#9fb3ca;max-width:700px;margin:0 auto 30px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.feature{background:#10223b;border:1px solid #1e3b5c;border-radius:12px;padding:25px}
+.feature h3{color:#67e8f9;margin-top:0}
+.feature p{color:#a9bdd5;font-size:14px}
+.privacy{background:#0d1d33;border-top:1px solid #1e3554;border-bottom:1px solid #1e3554}
+footer{text-align:center;padding:28px 15px;color:#8298b2;font-size:13px}
+@media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 8px}.hero{padding-top:65px}}
+</style>
 </head>
 
-
 <body>
+<header>
+<div class="brand">SecureGuard</div>
+<nav>
+<a href="#features">Features</a>
+<a href="#privacy">Privacy</a>
+<a href="/login.html">Login</a>
+</nav>
+</header>
 
-
-<div class="loader">
-
-
-    <div class="shield">
-        🛡️
-    </div>
-
-
-    <h1>
-        SecureGuard
-    </h1>
-
-
-    <div class="subtitle">
-        REAL-TIME CYBERSECURITY MONITORING
-    </div>
-
-
-    <div class="spinner"></div>
-
-
-    <div class="loading-text">
-        Initializing secure environment...
-    </div>
-
-
-    <div class="status">
-        ● SECURE SYSTEM INITIALIZING
-    </div>
-
-
+<main>
+<section class="hero">
+<div class="eyebrow">CYBERSECURITY MONITORING PLATFORM</div>
+<h1>Stay informed.<br><span>Stay security-aware.</span></h1>
+<p>SecureGuard helps users monitor account security events, review login activity, check connected device status and receive notifications about selected security events.</p>
+<div class="actions">
+<a class="btn primary" href="/register.html">Create Account</a>
+<a class="btn secondary" href="/login.html">Sign In</a>
 </div>
+</section>
 
+<section class="section" id="features">
+<h2>Security Monitoring Features</h2>
+<p class="section-intro">Review security-related information through one dashboard. Features depend on your account configuration and connected devices.</p>
 
-<script>
+<div class="features">
+<article class="feature">
+<h3>Account Activity</h3>
+<p>Review recorded login activity and security-related account events.</p>
+</article>
 
-    setTimeout(function () {
+<article class="feature">
+<h3>Security Alerts</h3>
+<p>View alerts generated by supported security monitoring checks.</p>
+</article>
 
-        window.location.href = "/login.html";
+<article class="feature">
+<h3>Device Monitoring</h3>
+<p>Review the connection and heartbeat status of registered devices.</p>
+</article>
 
-    }, 2200);
+<article class="feature">
+<h3>Breach Lookup</h3>
+<p>Check whether an email address appears in supported public breach data sources.</p>
+</article>
 
-</script>
+<article class="feature">
+<h3>Browser Extension</h3>
+<p>The optional extension can report login-form submission signals from supported HTTPS pages. It does not confirm that a login was successful.</p>
+</article>
 
+<article class="feature">
+<h3>Account Controls</h3>
+<p>Access your SecureGuard account and available security settings.</p>
+</article>
+</div>
+</section>
 
+<section class="privacy" id="privacy">
+<div class="section">
+<h2>Privacy Information</h2>
+<p class="section-intro">SecureGuard processes account and security-event information to provide its monitoring features. The optional browser extension reports website hostnames and login-related signals when configured with an account token. It does not read or transmit password values.</p>
+<p class="section-intro">Do not share your account token with anyone. Use the service only on accounts and devices you are authorized to monitor.</p>
+<p class="section-intro">Do not enter passwords or sensitive personal information anywhere except the legitimate sign-in page of the service you intend to use.</p>
+</div>
+</section>
+</main>
+
+<footer>
+SecureGuard | Cybersecurity Monitoring Platform
+</footer>
 </body>
-
 </html>
