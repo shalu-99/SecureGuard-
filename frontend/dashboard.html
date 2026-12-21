@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta name="google-site-verification" content="qoj_JNz9POgwLyNgLTT-rXymRMesp933MZTc9oU2174" />
@@ -445,6 +445,614 @@ footer{
         grid-template-columns:1fr;
     }
 }
+/* SENTINEL-STYLE SOC DESIGN */
+body {
+    background: radial-gradient(ellipse at top, #102b45 0%, #071321 45%, #030912 100%) !important;
+    color: #dceeff;
+}
+header {
+    background: rgba(5, 17, 31, 0.96) !important;
+    border-bottom: 1px solid #164767;
+    box-shadow: 0 5px 25px rgba(0, 180, 255, 0.08);
+}
+main { max-width: 1450px; }
+.hero h1 { color: #eaf7ff; letter-spacing: 1px; }
+.hero p { color: #86a9c4; }
+.stats {
+    gap: 18px;
+}
+.stat-card, .card, .panel {
+    background: linear-gradient(145deg, rgba(15, 37, 59, 0.96), rgba(7, 20, 35, 0.98)) !important;
+    border: 1px solid #174663 !important;
+    border-radius: 13px !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24), inset 0 1px rgba(100, 200, 255, 0.04);
+}
+.stat-card:hover, .card:hover, .panel:hover {
+    border-color: #1688b8 !important;
+    box-shadow: 0 0 22px rgba(0, 170, 255, 0.12);
+}
+.stat-card h2, .stat-card .value {
+    color: #42d9ff !important;
+}
+h2, h3 { color: #d9f1ff; }
+button {
+    background: linear-gradient(90deg, #087da9, #075b8b);
+    border: 1px solid #24b9e8;
+    color: white;
+    border-radius: 7px;
+}
+input {
+    background: #071827;
+    border: 1px solid #20506c;
+    color: #e5f6ff;
+}
+.activity-item, .alert-item, .device-item {
+    border-color: #17415b !important;
+}
+footer {
+    border-top: 1px solid #153b55;
+    color: #668ba7;
+}
+@media (max-width: 700px) {
+    main { padding-left: 12px; padding-right: 12px; }
+    .stats { gap: 10px; }
+}
+/* SECUREGUARD FUTURISTIC SOC REDESIGN */
+body { background-color:#030914 !important; background-image:radial-gradient(ellipse at 15% 10%,rgba(0,190,255,.15),transparent 40%),radial-gradient(ellipse at 85% 75%,rgba(0,100,220,.12),transparent 45%),linear-gradient(rgba(30,140,190,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(30,140,190,.035) 1px,transparent 1px) !important; background-size:auto,auto,35px 35px,35px 35px !important; background-attachment:fixed !important; }
+main {display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px !important;max-width:1500px !important;}
+main > .hero,main > .stats,main > .grid,main > #breachChecker,main > #networkTopology,main > #assetSummary {grid-column:1/-1;}
+main > #threatOverview,main > #systemIntegrity,main > #threatModel,main > #securityEventsSummary {min-width:0;}
+main .panel,main .card,main .stat-card {backdrop-filter:blur(12px);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease !important;}
+main .panel:hover,main .card:hover,main .stat-card:hover {transform:translateY(-3px);border-color:#27cfff !important;box-shadow:0 0 24px rgba(0,190,255,.18) !important;}
+main h3 {letter-spacing:.7px;text-transform:uppercase;font-size:14px;}
+main .panel-head span {color:#42d9ff;letter-spacing:1px;font-size:10px;}
+@media(max-width:850px){main {grid-template-columns:1fr !important;}main > * {grid-column:1/-1;}}
+
+/* VIEWPORT ALIGNMENT FIX */
+html,body{width:100%;max-width:100%;overflow-x:hidden!important;margin:0!important;}header{width:100%;max-width:100%;padding-left:24px!important;padding-right:24px!important;}main{width:100%!important;max-width:1500px!important;margin:0 auto!important;padding-left:24px!important;padding-right:24px!important;}main>*{min-width:0!important;max-width:100%;}main .stats,main .grid{width:100%;min-width:0;}@media(max-width:600px){header{padding-left:12px!important;padding-right:12px!important;}main{padding-left:12px!important;padding-right:12px!important;}}
+
+/* FINAL MAIN CONTENT CENTER FIX */
+main{width:calc(100% - 70px)!important;max-width:1450px!important;margin-left:auto!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important;}@media(max-width:700px){main{width:calc(100% - 24px)!important;}}
+.network-stage{padding:30px;text-align:center;min-height:260px;background:radial-gradient(ellipse,rgba(0,180,255,.15),transparent 70%)}.network-server{padding:20px;border:1px solid #35d9ff;border-radius:13px;background:#10263a;box-shadow:0 0 20px #087da8;color:#63e5ff}.network-pulse{display:block;width:12px;height:12px;margin:0 auto 10px;border-radius:50%;background:#43e27c;animation:networkPulse 1.5s infinite}.network-link{height:60px;width:2px;margin:auto;background:#35d9ff;position:relative}.network-signal{position:absolute;left:-4px;width:10px;height:10px;border-radius:50%;background:white;animation:signalTravel 2s infinite}.network-nodes{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}.network-device{padding:16px;border:1px solid #287b9b;border-radius:12px;background:#10263a}.network-device.online span{color:#43e27c}.network-device.offline span{color:#ff6478}@keyframes networkPulse{50%{opacity:.3}}@keyframes signalTravel{to{top:55px;opacity:0}}/* SECUREGUARD FINAL ANIMATION */ .network-stage{position:relative;overflow:hidden;border:1px solid rgba(40,200,255,.25);border-radius:16px;background:radial-gradient(ellipse at 50% 15%,rgba(0,190,255,.2),transparent 65%),linear-gradient(135deg,#071729,#030b17);box-shadow:inset 0 0 35px rgba(0,160,255,.08)}.network-server{position:relative;z-index:2;animation:serverGlow 2.5s ease-in-out infinite;border-color:#35d9ff;box-shadow:0 0 12px #087da8,0 0 30px rgba(0,190,255,.35)}.network-pulse{box-shadow:0 0 8px #43e27c,0 0 20px #43e27c;animation:networkPulse 1.2s ease-in-out infinite}.network-link{background:linear-gradient(to bottom,transparent,#35d9ff,transparent);box-shadow:0 0 10px #35d9ff}.network-signal{box-shadow:0 0 12px white,0 0 22px #35d9ff;animation:signalTravel 1.6s linear infinite}.network-device{position:relative;min-width:145px;animation:deviceFloat 3s ease-in-out infinite;box-shadow:0 0 12px rgba(0,150,220,.12)}.network-device.online{border-color:#43e27c;box-shadow:0 0 14px rgba(67,226,124,.22)}.network-device.offline{border-color:#ff6478;box-shadow:0 0 14px rgba(255,100,120,.2)}.network-device.online span{ text-shadow:0 0 10px #43e27c}.network-device.offline span{text-shadow:0 0 10px #ff6478}@keyframes serverGlow{50%{box-shadow:0 0 25px #087da8,0 0 45px rgba(0,190,255,.5)}}@keyframes deviceFloat{50%{transform:translateY(-5px)}}.network-caption{color:#65cfea;letter-spacing:2px;font-size:11px}/* SECUREGUARD FINAL ENTERPRISE SOC THEME */
+body{background:radial-gradient(ellipse at top,#12365a,#050b16 65%) fixed!important;color:#e8f4ff!important}
+header,.panel,.stats>div{background:linear-gradient(145deg,#10263d,#061323)!important;border:1px solid rgba(53,217,255,.3)!important;border-radius:16px!important;box-shadow:0 8px 28px #0008!important}
+.panel h3{color:#35d9ff!important;text-transform:uppercase;letter-spacing:1px}
+.network-stage{border:1px solid #35d9ff!important;border-radius:16px!important;box-shadow:0 0 25px #087da833!important}
+footer{border-top:1px solid #24516d!important;color:#8ca8c2!important}
+body{background:radial-gradient(ellipse at top,#16466b,#030914 75%) fixed!important}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(#24caff22 1px,transparent 1px),linear-gradient(90deg,#24caff22 1px,transparent 1px);background-size:35px 35px}footer{text-align:center!important;width:100%!important;margin:30px auto!important;padding:25px!important}
+ .hero{background:linear-gradient(110deg,#092b49,#061426)!important;border:1px solid #20caff!important;box-shadow:0 0 25px #008dcc44!important;border-radius:18px!important} .stats .card{background:linear-gradient(145deg,#102e49,#071525)!important;border:1px solid #22bce8!important;border-radius:15px!important;box-shadow:0 8px 25px #0008!important;padding:24px!important}.stats .card:hover{transform:translateY(-5px);box-shadow:0 0 25px #00bfff55!important;border-color:#35d9ff!important}.stat-value{color:#42d9ff!important;text-shadow:0 0 15px #008dcc77!important}#threatOverview,#systemIntegrity,#threatModel{background:linear-gradient(145deg,#102a43,#061323)!important;border:1px solid #20caff66!important;border-radius:16px!important;box-shadow:0 8px 25px #0008!important}#threatOverview h3,#systemIntegrity h3,#threatModel h3{color:#45d9ff!important}main{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px!important}main>.hero,main>.stats,main>.grid,main>#breachChecker,main>#securityEventsSummary,main>#networkTopology,main>#assetSummary{grid-column:1/-1!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:auto!important;min-width:0!important;width:100%!important}@media(max-width:850px){main{grid-template-columns:1fr!important}main>*{grid-column:1/-1!important}}
+html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important}main{display:grid!important;width:100%!important;max-width:1500px!important;margin:0 auto!important;padding:0 24px!important;box-sizing:border-box!important;position:relative!important;left:auto!important;transform:none!important}main>*{min-width:0!important;max-width:100%!important}.grid{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(0,1fr)!important;width:100%!important;min-width:0!important}.grid>.panel{min-width:0!important;width:100%!important;box-sizing:border-box!important}@media(max-width:850px){.grid{grid-template-columns:minmax(0,1fr)!important}main{padding-left:12px!important;padding-right:12px!important}}
+/* CLEAN FINAL DASHBOARD LAYOUT */ html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden!important}main{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:100%!important;max-width:1450px!important;margin:0 auto!important;padding:24px!important;box-sizing:border-box!important;gap:22px!important;position:static!important;left:auto!important;transform:none!important}main>*{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}main>.hero,main>.stats,main>.grid,main>#breachChecker,main>#securityEventsSummary,main>#networkTopology,main>#assetSummary{grid-column:1/-1!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:auto!important;width:100%!important;min-width:0!important}.grid{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(0,1fr)!important;width:100%!important;min-width:0!important}.grid>.panel{min-width:0!important;width:100%!important;box-sizing:border-box!important}@media(max-width:850px){main{grid-template-columns:minmax(0,1fr)!important;padding:12px!important}main>*{grid-column:1/-1!important}.grid{grid-template-columns:minmax(0,1fr)!important}}
+/* PANEL CONTENT SPACING FIX */.hero{padding:28px!important;box-sizing:border-box!important}.panel{box-sizing:border-box!important}.panel>h3{padding:18px 22px!important;margin:0!important;box-sizing:border-box!important}.panel>small{display:block!important;padding:12px 22px 20px!important;line-height:1.7!important;box-sizing:border-box!important}.panel>.activity-box,.panel>#deviceList,.panel>.network-stage{margin:0 20px 20px!important;box-sizing:border-box!important;width:auto!important}#securityEventsSummary>div{padding:18px 22px!important;line-height:1.8!important;overflow-wrap:anywhere!important}.panel p,.hero p{line-height:1.7!important;overflow-wrap:anywhere!important}
+</style>
+<style>
+body {
+ background: radial-gradient(ellipse at 15% 5%, #16466b 0%, #071525 48%, #020711 100%) fixed !important;
+ color: #e8f4ff !important;
+}
+body:before {
+ content: "";
+ position: fixed;
+ inset: 0;
+ pointer-events: none;
+ z-index: 0;
+ opacity: .18;
+ background-image: linear-gradient(#24caff33 1px, transparent 1px), linear-gradient(90deg,#24caff33 1px,transparent 1px);
+ background-size: 35px 35px;
+}
+header, main, footer { position: relative; z-index: 1; }
+main {
+ display: grid !important;
+ grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+ width: 94% !important;
+ max-width: 1450px !important;
+ margin: auto !important;
+ padding: 24px 0 !important;
+ gap: 22px !important;
+ box-sizing: border-box !important;
+}
+main > * { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; }
+main > .hero, main > .stats, main > .grid, main > #breachChecker, main > #securityEventsSummary, main > #networkTopology, main > #assetSummary { grid-column: 1/-1 !important; }
+main .panel, main .stats .card {
+ background: linear-gradient(145deg,#102e49,#061323) !important;
+ border: 1px solid #20caff66 !important;
+ border-radius: 16px !important;
+ box-shadow: 0 8px 28px #0008,0 0 15px #008dcc22 !important;
+}
+main h3 { color: #45d9ff !important; }
+.network-stage { background: radial-gradient(ellipse at center,#123b5c,#030b17) !important; border: 1px solid #35d9ff !important; }
+@media(max-width:850px) {
+ main { grid-template-columns: minmax(0,1fr) !important; width:94% !important; }
+ main > * { grid-column:1/-1 !important; }
+}
+</style>
+<style>
+.sg-sidebar{position:fixed!important;left:0;top:0;bottom:0;width:225px;padding:110px 15px 25px;background:linear-gradient(180deg,#071b30,#020914);border-right:1px solid #16bce866;z-index:10;display:flex;flex-direction:column;gap:12px;box-sizing:border-box}.sg-sidebar a{padding:14px;color:#a9cce2;text-decoration:none;border-radius:9px;border:1px solid transparent}.sg-sidebar a:hover{color:#45d9ff;background:#103653;border-color:#20caff88}header{margin-left:225px!important;width:calc(100% - 225px)!important;box-sizing:border-box}main{margin-left:225px!important;width:calc(100% - 225px)!important}footer{margin-left:225px!important}@media(max-width:850px){.sg-sidebar{position:relative;width:100%;height:auto;padding:10px;flex-direction:row;flex-wrap:wrap}header,main,footer{margin-left:0!important;width:100%!important}}
+</style>
+<style>.sg-sidebar{position:fixed!important;left:0!important;top:0!important;bottom:0!important;width:200px!important;height:100vh!important;display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;padding:110px 12px 20px!important;z-index:100!important}.sg-sidebar a{display:block!important;flex-shrink:0!important}header{margin-left:200px!important;width:calc(100% - 200px)!important}main{margin-left:200px!important;width:calc(100% - 200px)!important}footer{margin-left:200px!important}@media(max-width:850px){.sg-sidebar{position:fixed!important;flex-direction:column!important;flex-wrap:nowrap!important}}</style><style>.sg-side-brand{display:flex;align-items:center;gap:10px;padding:12px 5px 24px;margin-bottom:12px;border-bottom:1px solid #16bce855}.sg-side-logo{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:1px solid #35d8ff;border-radius:12px;color:#45dfff;font-size:24px;box-shadow:0 0 14px #16bce855}.sg-side-brand strong{display:block;color:#e5f7ff;font-size:17px}.sg-side-brand small{display:block;color:#79a9c3;font-size:8px;letter-spacing:1.5px;margin-top:5px}</style><style>.hero{position:relative!important;overflow:hidden!important;isolation:isolate!important;min-height:150px!important}.sg-map-art{position:absolute!important;inset:0!important;z-index:-1!important;opacity:.8!important;pointer-events:none!important}.sg-map-art svg{width:100%!important;height:100%!important;display:block!important}.hero>div:not(.sg-map-art),.hero .live{position:relative!important;z-index:2!important}</style><style id="sg-final-visual-polish">.hero{position:relative!important;min-height:190px!important;padding:32px!important;background:radial-gradient(ellipse at 75% 50%,#07507888,transparent 55%),linear-gradient(110deg,#071a2d,#0a2942)!important;border:1px solid #24caff88!important;border-radius:18px!important;box-shadow:0 0 28px #008dcc33!important}.hero h2{color:#e8faff!important;text-shadow:0 0 16px #16bce855}.sg-map-art{opacity:.65!important}.stats>div,.stats .card{background:linear-gradient(145deg,#102b45,#071525)!important;border:1px solid #1b83a8!important;border-radius:15px!important;box-shadow:0 8px 25px #0007!important}.panel{background:linear-gradient(145deg,#10263d,#061323)!important;border:1px solid #1b6688!important;border-radius:16px!important;box-shadow:0 8px 28px #0008!important;overflow:hidden!important}.panel-head{background:linear-gradient(90deg,#0c2942,#0a1b2d)!important;border-bottom:1px solid #1c6685!important}.panel-head h3,.panel>h3{color:#45dfff!important;letter-spacing:1px!important}.network-stage{border-color:#25cfff88!important}footer{box-sizing:border-box!important;padding:25px!important;border-top:1px solid #24516d!important;color:#8ca8c2!important;text-align:center!important}@media(max-width:850px){.hero{padding:22px!important;min-height:160px!important}.hero h2{font-size:22px!important}}</style><style id="sg-responsive-final">@media(max-width:850px){html,body{overflow-x:hidden!important}.sg-sidebar{left:0!important;top:0!important;width:100%!important;height:auto!important;min-height:0!important;padding:10px!important;position:relative!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:5px!important}.sg-side-brand{width:100%!important;padding:8px!important;margin:0!important}.sg-sidebar a{padding:9px!important;font-size:12px!important}header,main,footer{margin-left:0!important;width:100%!important}main{padding:12px!important;grid-template-columns:minmax(0,1fr)!important}.hero{width:100%!important}.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.grid{grid-template-columns:minmax(0,1fr)!important}}@media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr)!important}.hero h2{font-size:20px!important}.panel{border-radius:12px!important}}</style><style>.sg-threat-ring{width:142px;height:142px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#ff536b 0deg,#ff536b 100deg,#19364c 100deg 360deg);box-shadow:0 0 22px #ff536b44;position:relative;flex-shrink:0}.sg-threat-ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:#091a2b;border:1px solid #28516b}.sg-threat-ring>div{position:relative;text-align:center;display:flex;flex-direction:column;gap:7px}.sg-threat-ring strong{font-size:16px;color:#ff7182}.sg-threat-ring small{font-size:9px;letter-spacing:1px;color:#9bbbd0}</style>
+<style>.sg-integrity-core{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;border:2px solid #36e69a;background:radial-gradient(circle,#1b805355,#092b2b 68%);box-shadow:0 0 18px #36e69a88,inset 0 0 20px #36e69a44;flex-shrink:0;animation:sgPulse 2.5s ease-in-out infinite}.sg-integrity-check{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#123f37;border:1px solid #55e6a5;color:#65ffb6;font-size:32px;text-shadow:0 0 12px #55e6a5;box-shadow:0 0 15px #36e69a66}@keyframes sgPulse{50%{box-shadow:0 0 28px #36e69aaa,inset 0 0 25px #36e69a66}}</style>
+<style id="sg-threat-model-polish">#threatModel{background:linear-gradient(145deg,#091a2d,#071322)!important}#threatModel>div:last-child{padding:22px!important}#threatModel [id$="Bar"]{box-shadow:0 0 12px currentColor;transition:width .5s ease}#threatModel #modelHighBar{box-shadow:0 0 12px #ff5c70}#threatModel #modelMediumBar{box-shadow:0 0 12px #ffc857}#threatModel #modelLowBar{box-shadow:0 0 12px #42d9ff}#threatModel strong{font-size:18px;color:#e8f8ff;text-shadow:0 0 8px #42d9ff55}#threatModel .panel-head span{color:#42d9ff;letter-spacing:1px;font-size:10px}</style>
+<style id="sg-network-visual-polish">#networkTopology{background:linear-gradient(145deg,#091b30,#06111f)!important;border:1px solid #20caff88!important;box-shadow:0 0 24px #008dcc22!important;border-radius:16px!important;overflow:hidden}#networkTopology>h3{padding:20px 22px!important;margin:0!important;color:#45d9ff!important;letter-spacing:1px!important;border-bottom:1px solid #20caff33!important}#networkTopology .network-stage{min-height:220px!important;padding:28px 20px!important;background:radial-gradient(ellipse at center,#0c3450 0%,#071525 72%)!important;border:1px solid #1b789955!important;border-radius:14px!important}#networkTopology .network-server{border:1px solid #35d9ff!important;box-shadow:0 0 22px #00bfff55!important;background:#092b45!important}#networkTopology .network-pulse,#networkTopology .network-signal{box-shadow:0 0 14px #42eaff!important}#networkTopology .network-caption{color:#42d9ff!important;letter-spacing:2px!important;text-align:center!important;font-size:11px!important}</style>
+<style id="sg-footer-polish">footer{border-top:1px solid #20caff55!important;background:linear-gradient(90deg,#061322,#0b2740,#061322)!important;color:#79cce5!important;text-align:center!important;padding:24px 15px!important;margin-top:35px!important;font-size:12px!important;letter-spacing:1.2px!important;box-shadow:0 -8px 25px #008dcc12!important}footer:before{content:"SECUREGUARD  //  ";color:#42d9ff;font-weight:800;text-shadow:0 0 10px #00bfff88}</style>
+<style id="sg-sidebar-bottom-polish">.sg-sidebar-bottom{margin-top:auto;padding:18px 8px 5px;border-top:1px solid #20caff44}.sg-status-line{font-size:10px;letter-spacing:1px;color:#62e9a0;display:flex;align-items:center;gap:8px;margin-bottom:18px}.sg-status-dot{width:8px;height:8px;border-radius:50%;background:#43e27c;box-shadow:0 0 12px #43e27c}.sg-bottom-brand{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#45d9ff}.sg-bottom-brand small{display:block;font-size:8px;color:#7da6bf;margin-top:6px;letter-spacing:1px}</style>
+<style id="sg-hero-shield-polish">
+.hero:after{content:"ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â°ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¸ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚ÂºÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡";position:absolute;right:9%;top:50%;transform:translateY(-55%);font-size:100px;color:#43dfff;text-shadow:0 0 12px #00cfff,0 0 35px #00aaff,0 0 65px #0088ff;opacity:.85;z-index:1;pointer-events:none;animation:sgShieldGlow 3s ease-in-out infinite}
+.hero:before{content:"";position:absolute;right:5%;top:72%;width:38%;height:42px;background:#20caff;clip-path:polygon(0 47%,38% 47%,43% 5%,48% 95%,53% 28%,58% 53%,100% 53%,100% 59%,58% 59%,53% 40%,48% 100%,43% 17%,38% 53%,0 53%);filter:drop-shadow(0 0 7px #00cfff);z-index:1;pointer-events:none}
+@keyframes sgShieldGlow{50%{text-shadow:0 0 22px #00eaff,0 0 55px #008cff,0 0 85px #0088ff;opacity:1}}
+@media(max-width:850px){.hero:after{font-size:65px;right:7%;top:30%}.hero:before{top:48%;width:45%}}
+</style>
+<style id="sg-stat-card-polish">.stats .card{position:relative;overflow:hidden;padding:24px 22px;min-height:145px;border:1px solid rgba(39,199,255,.35);border-radius:14px;background:linear-gradient(135deg,#0a1e34,#050f1e);box-shadow:0 0 18px rgba(0,174,255,.12);transition:.25s}.stats .card:hover{transform:translateY(-4px);border-color:#24d8ff;box-shadow:0 0 22px rgba(0,195,255,.2)}.stats .stat-label{color:#91b8d0;font-size:12px;letter-spacing:1px;text-transform:uppercase}.stats .stat-value{margin-top:13px;color:#53ddff;font-size:30px;font-weight:800;text-shadow:0 0 14px #00cfff}.stats .card:nth-child(2) .stat-value{color:#ff687b}.stats .card:nth-child(3) .stat-value{color:#55e6a5}.stats .card:nth-child(4) .stat-value{color:#b58cff}.stats .stat-info{margin-top:9px;color:#7799b2;font-size:11px}</style><style id="sg-alert-panel-polish">#alertList{display:flex;flex-direction:column;gap:10px;padding:14px}.alert-list .empty{padding:22px;text-align:center;color:#83a9c2;background:rgba(10,30,50,.5);border:1px dashed rgba(40,190,255,.25);border-radius:10px}.panel:has(#alertList){border:1px solid rgba(0,190,255,.25);box-shadow:0 0 18px rgba(0,150,255,.07)}.panel:has(#alertList) .panel-head{border-bottom:1px solid rgba(0,190,255,.2);padding:16px 20px}.panel:has(#alertList) .panel-head h3{color:#63ddff;text-shadow:0 0 10px rgba(0,190,255,.3)}#alertList>*{border:1px solid rgba(40,180,230,.2);border-radius:9px;background:linear-gradient(110deg,rgba(10,35,57,.9),rgba(5,17,32,.9));padding:13px 15px;transition:.2s}#alertList>*:hover{border-color:#27cfff;box-shadow:0 0 14px rgba(0,190,255,.12)}@media(max-width:600px){#alertList{padding:10px}}</style><style id="sg-map-enhancement">.sg-map-art{position:absolute;inset:0;opacity:.9;pointer-events:none;overflow:hidden}.sg-map-art svg{width:100%;height:100%;filter:drop-shadow(0 0 7px #00bfff)}.sg-map-art g[fill="#16bce8"]{fill:#087eae!important;opacity:.32!important}.sg-map-art g[fill="none"]{stroke:#28dfff!important;stroke-width:1.8!important;opacity:.65!important}.sg-map-art circle{filter:drop-shadow(0 0 7px #00dfff);animation:sgMapPulse 2s ease-in-out infinite alternate}.sg-map-art circle:nth-child(even){animation-delay:1s}@keyframes sgMapPulse{from{opacity:.45}to{opacity:1}}.hero{overflow:hidden}</style><style id="sg-device-monitor-polish">#deviceList{display:flex;flex-direction:column;gap:10px;padding:14px 20px 20px}#deviceList p{margin:0!important;padding:16px 18px!important;border:1px solid #20caff44!important;border-left:3px solid #35d9ff!important;border-radius:10px!important;background:linear-gradient(100deg,#102b45,#071525)!important;color:#d9f3ff!important;font-size:13px!important;letter-spacing:.5px!important;transition:.25s!important}#deviceList p:hover{border-color:#35d9ff!important;box-shadow:0 0 16px #00bfff33!important;transform:translateX(3px)}#assetSummary>div>div{min-width:110px;padding:16px;margin:8px;border:1px solid #20caff44;border-radius:12px;background:#0a2035;color:#8fc8df;letter-spacing:1px;font-size:11px}#assetSummary strong{display:block;margin-top:10px;color:#45d9ff;font-size:25px;text-shadow:0 0 12px #00bfff66}</style><style id="sg-device-card-final">#deviceList{display:flex;flex-direction:column;gap:14px;padding:18px 22px}#deviceList .device-card{display:flex;align-items:center;gap:14px;padding:18px;background:linear-gradient(110deg,#102d48,#071626);border:1px solid #1b7599;border-left:4px solid #26dfff;border-radius:12px;box-shadow:0 0 14px #00bfff18;transition:.25s}#deviceList .device-card:hover{border-color:#28dfff;box-shadow:0 0 22px #00bfff44;transform:translateY(-2px)}.device-icon{font-size:23px}.device-card strong{color:#d9f5ff;font-size:14px;flex:1}.device-status{padding:6px 12px;border-radius:20px;font-size:10px;font-weight:800;letter-spacing:1px}.device-status.online{color:#53f5a5;background:#0b573b66;border:1px solid #35e99a}.device-status.offline{color:#ff7184;background:#64202c66;border:1px solid #ff6378}.network-device{display:flex!important;align-items:center;justify-content:center;gap:9px!important;flex-wrap:wrap}.network-device span{margin-left:5px}</style><style id="sg-activity-history-polish">#loginHistoryList,#userActivityList{display:flex;flex-direction:column;gap:12px;padding:18px 20px;max-height:420px;overflow-y:auto}#loginHistoryList .activity-row,#userActivityList .activity-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:15px 17px!important;margin:0!important;background:linear-gradient(110deg,#102b45,#071525)!important;border:1px solid #176184!important;border-left:4px solid #27cfff!important;border-radius:10px!important;color:#cceafa!important;font-size:12px;line-height:1.7;transition:.25s}#loginHistoryList .activity-row:hover,#userActivityList .activity-row:hover{border-color:#31dfff!important;box-shadow:0 0 18px #00bfff30;transform:translateX(3px)}#loginHistoryList .activity-row span:first-child{font-weight:800;color:#53ddff}#userActivityList .activity-row span:first-child{font-weight:700;color:#d8f4ff}#loginHistoryList .activity-row span:last-child,#userActivityList .activity-row span:last-child{color:#8eb6ce}#loginHistoryList:empty,#userActivityList:empty{min-height:50px}@media(max-width:600px){#loginHistoryList,#userActivityList{padding:10px}}</style><style id="sg-breach-checker-polish">#breachChecker{position:relative;overflow:hidden;border:1px solid #20caff88!important;background:linear-gradient(125deg,#0c2943,#061323)!important;box-shadow:0 0 25px #008dcc22!important}#breachChecker>.panel-head{border-bottom:1px solid #20caff33;padding:18px 22px}#breachChecker>p{padding:14px 22px 4px;color:#a9c9dd;line-height:1.7}#breachCheckForm{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 22px 20px}#breachEmail{flex:1;min-width:220px;background:#061525!important;color:#e4f7ff!important;border:1px solid #248db5!important;border-radius:10px!important;padding:14px 16px!important;outline:none;box-shadow:inset 0 0 12px #00aaff0b}#breachEmail:focus{border-color:#35dcff!important;box-shadow:0 0 16px #00bfff44!important}#breachCheckButton{padding:13px 24px!important;border:1px solid #39dfff!important;border-radius:9px!important;background:linear-gradient(110deg,#087eae,#07517c)!important;color:#fff!important;font-weight:800!important;letter-spacing:.7px;cursor:pointer;box-shadow:0 0 15px #00bfff33;transition:.2s}#breachCheckButton:hover{transform:translateY(-2px);box-shadow:0 0 23px #00bfff66!important}#breachCheckStatus{margin:0 22px 12px;padding:10px 14px;color:#52dfff;font-weight:700}#breachCheckResults{margin:0 22px 18px!important;padding:16px!important;min-height:35px;border:1px solid #1b759944!important;border-radius:10px!important;background:linear-gradient(110deg,#091d31,#06111f)!important;color:#d7efff!important;line-height:1.7}#breachChecker>small{display:block;padding:8px 22px 20px;color:#779db5;line-height:1.7}@media(max-width:600px){#breachCheckForm{padding:12px}#breachCheckButton{width:100%}}</style><style id="sg-sidebar-final-polish">.sg-sidebar{background:linear-gradient(180deg,#081d32 0%,#040d19 100%)!important;border-right:1px solid #20caff55!important;box-shadow:8px 0 28px #0005!important;gap:10px!important}.sg-side-brand{margin-bottom:18px!important}.sg-sidebar a{display:flex!important;align-items:center!important;gap:10px!important;padding:14px 13px!important;color:#a9cce2!important;font-size:12px!important;font-weight:700!important;letter-spacing:.4px!important;border:1px solid transparent!important;border-left:3px solid transparent!important;border-radius:8px!important;transition:all .22s ease!important}.sg-sidebar a:hover{color:#55e4ff!important;background:linear-gradient(90deg,#0c3b59,#0a2035)!important;border-color:#20caff33!important;border-left-color:#35dcff!important;box-shadow:0 0 16px #00bfff22!important;transform:translateX(3px)}.sg-sidebar-bottom{margin-top:auto!important}</style>
+<style id="sg-mobile-nav-final">@media(max-width:850px){.sg-sidebar{position:relative!important;width:100%!important;height:auto!important;min-height:0!important;padding:12px!important;flex-direction:row!important;flex-wrap:wrap!important;gap:7px!important}.sg-side-brand{flex:0 0 100%!important}.sg-sidebar a{flex:1 1 auto!important;justify-content:center!important;min-width:100px!important;padding:10px 8px!important;font-size:11px!important}header,main,footer{margin-left:0!important;width:100%!important}}@media(max-width:480px){.sg-sidebar a{flex:1 1 42%!important;min-width:0!important}}</style>
+<style id="sg-enterprise-master-design">
+:root{
+ --bg:#050b18;--panel:#0b1729;--panel2:#10213a;
+ --cyan:#00d9ff;--blue:#168cff;--text:#e7f5ff;
+ --muted:#88a9c3;--line:rgba(63,190,235,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0!important;background:
+ radial-gradient(ellipse at 50% 0%,#102b49 0%,transparent 48%),
+ linear-gradient(135deg,#050b18,#071426 55%,#050b18)!important;
+ color:var(--text)!important;font-family:Inter,"Segoe UI",Arial,sans-serif!important;
+ min-height:100vh;overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background-image:linear-gradient(rgba(34,160,210,.035) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(34,160,210,.035) 1px,transparent 1px);
+ background-size:38px 38px;
+}
+header{
+ margin-left:238px!important;width:calc(100% - 238px)!important;
+ min-height:76px;padding:16px 30px!important;
+ display:flex;align-items:center;justify-content:space-between;
+ background:rgba(7,19,36,.94)!important;
+ border-bottom:1px solid var(--line)!important;
+ box-shadow:0 8px 30px #0005;position:relative;z-index:5;
+}
+header a,.btn{border:1px solid #1a6385!important;border-radius:8px!important;
+ color:#c9f5ff!important;background:#0c2941!important;padding:10px 18px!important;
+ text-decoration:none!important}
+header a:hover,.btn:hover{background:#104263!important;border-color:var(--cyan)!important}
+.sg-sidebar{
+ position:fixed!important;left:0!important;top:0!important;bottom:0!important;
+ width:238px!important;height:100vh!important;z-index:20!important;
+ display:flex!important;flex-direction:column!important;gap:9px!important;
+ padding:25px 14px!important;background:linear-gradient(180deg,#09182b,#06101e)!important;
+ border-right:1px solid #16415b!important;box-shadow:8px 0 30px #0004;
+ overflow-y:auto!important;
+}
+.sg-side-brand{display:flex!important;align-items:center!important;gap:12px!important;
+ padding:12px 8px 24px!important;margin-bottom:14px!important;
+ border-bottom:1px solid var(--line)!important;color:#fff!important}
+.sg-side-brand strong{font-size:19px!important;letter-spacing:.5px}
+.sg-side-brand small{display:block;color:#5fcce9!important;font-size:9px!important;letter-spacing:1.6px;margin-top:5px}
+.sg-side-logo{width:42px;height:42px;display:grid;place-items:center;
+ border:1px solid #1686aa;border-radius:12px;background:#0d3049;
+ color:#58e5ff;font-size:24px}
+.sg-sidebar>a{
+ display:flex!important;align-items:center!important;gap:10px!important;
+ padding:13px 12px!important;border:1px solid transparent!important;
+ border-radius:8px!important;color:#9bb8ce!important;text-decoration:none!important;
+ font-size:13px!important;transition:.2s!important;
+}
+.sg-sidebar>a:hover,.sg-sidebar>a:focus{
+ color:#55e4ff!important;background:linear-gradient(90deg,#0c3b59,#0a2035)!important;
+ border-color:#20caff33!important;transform:translateX(3px)
+}
+.sg-sidebar-bottom{margin-top:auto!important;padding:15px 7px 8px!important;
+ border-top:1px solid var(--line)!important}
+.sg-status-line{color:#59e6ae!important;font-size:10px!important;letter-spacing:1px}
+.sg-status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+ background:#39e6a1;box-shadow:0 0 12px #39e6a1;margin-right:7px}
+.sg-bottom-brand{color:#7b9db7!important;font-size:10px!important;letter-spacing:1px;margin-top:12px}
+.sg-bottom-brand small{display:block;font-size:8px!important;margin-top:4px}
+main{
+ margin-left:238px!important;width:calc(100% - 238px)!important;
+ max-width:none!important;padding:26px 30px 38px!important;
+ display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;
+ gap:19px!important;align-items:stretch!important;
+}
+main>.hero{
+ grid-column:1/-1!important;position:relative!important;min-height:190px!important;
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ overflow:hidden!important;padding:32px 38px!important;border-radius:16px!important;
+ border:1px solid #1a5270!important;
+ background:linear-gradient(105deg,#0b2945 0%,#0b1d34 54%,#0b2941 100%)!important;
+ box-shadow:0 14px 38px #0005!important;
+}
+.hero h2{font-size:clamp(24px,3vw,34px)!important;color:#f0fbff!important;
+ margin:0 0 10px!important;position:relative;z-index:2}
+.hero p{color:#9bbbd0!important;font-size:14px!important;position:relative;z-index:2}
+.hero .live{position:relative;z-index:2;border:1px solid #27cfa2;
+ color:#65edbd!important;background:#0c3b3a;padding:10px 15px;border-radius:30px;
+ font-size:10px!important;letter-spacing:1.5px}
+.hero:after{content:"\1F6E1";position:absolute;right:8%;top:18px;
+ font-family:"Segoe UI Symbol";font-size:115px;color:#22c9f5;opacity:.08}
+.sg-map-art{position:absolute!important;right:2%!important;top:0!important;
+ width:57%!important;height:100%!important;opacity:.55!important;pointer-events:none}
+.sg-map-art svg{width:100%;height:100%}
+main>.stats{
+ grid-column:1/-1!important;display:grid!important;
+ grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;
+}
+.stats .card{
+ min-width:0;padding:22px!important;border-radius:13px!important;
+ background:linear-gradient(145deg,#10243c,#0a1729)!important;
+ border:1px solid var(--line)!important;box-shadow:0 9px 25px #0003!important;
+ position:relative;overflow:hidden
+}
+.stats .card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--cyan)}
+.stat-label{font-size:11px!important;color:#8eabc3!important;letter-spacing:1px;text-transform:uppercase}
+.stat-value{font-size:30px!important;font-weight:750!important;color:#e9faff!important;margin:12px 0 7px!important}
+.stat-info{font-size:11px!important;color:#7594ad!important}
+main>section.panel{
+ min-width:0!important;background:linear-gradient(145deg,#0e2035,#091729)!important;
+ border:1px solid var(--line)!important;border-radius:13px!important;
+ box-shadow:0 10px 28px #0003!important;overflow:hidden!important;
+}
+.panel-head{display:flex!important;justify-content:space-between!important;
+ align-items:center!important;gap:10px!important;padding:17px 20px!important;
+ border-bottom:1px solid var(--line)!important;background:#10243b!important}
+.panel-head h3,.panel>h3{color:#e6f8ff!important;font-size:14px!important;
+ letter-spacing:.4px!important;margin:0!important}
+.panel-head span{font-size:9px!important;letter-spacing:1px!important;color:#58cce9!important}
+#threatOverview,#systemIntegrity,#threatModel{grid-column:span 4!important}
+main>.grid{
+ grid-column:1/-1!important;display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;
+ min-width:0!important;
+}
+main>.grid>.panel{min-width:0!important;background:linear-gradient(145deg,#0e2035,#091729)!important;
+ border:1px solid var(--line)!important;border-radius:13px!important;overflow:hidden!important}
+main>.grid .panel-head{background:#10243b!important}
+main>.grid .services{padding:10px 18px!important}
+.service{padding:13px 5px!important;border-bottom:1px solid #19344c!important}
+.service:last-child{border-bottom:0!important}
+.service-info strong{color:#dff5ff!important;font-size:12px!important}
+.service-info small{color:#7898b2!important}
+.service-status{color:#55e6ad!important;font-size:10px!important}
+.service-icon{color:#50dfff!important}
+#breachChecker{grid-column:span 6!important;padding:0 20px 20px!important}
+#breachChecker>p{color:#9bb5c9!important;font-size:13px!important;margin:18px 0}
+#breachChecker form{display:flex;gap:10px;flex-wrap:wrap}
+#breachChecker input{background:#071527!important;border:1px solid #24506b!important;
+ color:#e9faff!important;border-radius:8px!important;padding:12px!important}
+#breachChecker button{background:#087da5!important;color:white!important;
+ border:1px solid #16bfe9!important;border-radius:8px!important;padding:11px 20px!important}
+#breachChecker>small{display:block;color:#7796ad!important;font-size:10px!important;margin-top:16px}
+main>section.panel:has(#loginHistoryList){grid-column:span 6!important}
+#securityEventsSummary{grid-column:span 6!important;padding:18px 20px!important}
+#securityEventsSummary h3{color:#e6f8ff!important;font-size:14px!important}
+main>section.activity{grid-column:span 6!important}
+main>section.panel:has(#deviceList){grid-column:span 6!important;padding:18px 20px!important}
+#networkTopology{grid-column:span 8!important;padding:18px 20px!important}
+#assetSummary{grid-column:span 4!important;padding:18px 15px!important}
+#networkTopology h3,#assetSummary h3{color:#e6f8ff!important;font-size:14px!important}
+.activity-box,.alert-list{color:#b8d0e2!important}
+.empty{color:#7698b2!important;padding:18px!important}
+#deviceList,#networkNodes{color:#b8d0e2!important}
+#assetSummary strong{display:block;color:#4de0ff!important;font-size:25px!important;margin-top:8px}
+.sg-threat-ring,.sg-integrity-core{flex-shrink:0}
+footer{
+ margin-left:238px!important;width:calc(100% - 238px)!important;
+ padding:22px!important;text-align:center!important;
+ color:#6687a1!important;font-size:11px!important;
+ border-top:1px solid var(--line)!important;background:#071426!important;
+}
+@media(max-width:1100px){
+ main{padding:20px!important}
+ #threatOverview,#systemIntegrity,#threatModel{grid-column:span 6!important}
+ #threatModel{grid-column:1/-1!important}
+ #networkTopology{grid-column:span 7!important}
+ #assetSummary{grid-column:span 5!important}
+}
+@media(max-width:850px){
+ .sg-sidebar{position:relative!important;width:100%!important;height:auto!important;
+ min-height:0!important;flex-direction:row!important;flex-wrap:wrap!important;
+ padding:12px!important;gap:7px!important}
+ .sg-side-brand{flex:0 0 100%!important;padding:8px!important;margin:0!important}
+ .sg-sidebar>a{flex:1 1 auto!important;justify-content:center!important;
+ min-width:100px!important;padding:10px 7px!important;font-size:11px!important}
+ .sg-sidebar-bottom{display:none!important}
+ header,main,footer{margin-left:0!important;width:100%!important}
+ header{padding:14px 18px!important}
+ main{padding:16px!important}
+}
+@media(max-width:600px){
+ main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #threatOverview,#systemIntegrity,#threatModel,
+ main>.grid, #breachChecker,main>section.panel:has(#loginHistoryList),
+ #securityEventsSummary,main>section.activity,
+ main>section.panel:has(#deviceList),#networkTopology,#assetSummary{
+ grid-column:1/-1!important}
+ main>.grid{grid-template-columns:1fr!important}
+ main>.hero{padding:25px 20px!important;min-height:175px!important}
+ .hero .live{font-size:9px!important}
+ .sg-map-art{width:90%!important;opacity:.25!important}
+}
+</style><style id="sg-final-icon-sidebar-fix">.hero:after{content:"\1F6E1"!important;font-family:"Segoe UI Symbol",sans-serif!important}.sg-sidebar-bottom{padding-left:12px!important;padding-right:8px!important}.sg-bottom-brand{font-size:10px!important;letter-spacing:.8px!important;overflow-wrap:anywhere!important}</style><style id="sg-final-layout">
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+.sg-sidebar{position:fixed!important;left:18px!important;top:96px!important;width:215px!important;height:calc(100vh - 116px)!important;overflow-y:auto!important;z-index:100!important}
+main{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:18px!important;width:calc(100% - 270px)!important;max-width:1600px!important;margin:24px 20px 40px 250px!important;padding:0!important;min-width:0!important}
+main>section{min-width:0!important;grid-column:1/-1!important}
+main>.hero{min-height:210px!important;position:relative!important;overflow:hidden!important;padding:38px 42px!important;display:flex!important;align-items:center!important}
+.hero h2{position:relative!important;z-index:2!important;margin:0!important;font-size:clamp(26px,3vw,40px)!important}
+.hero .sg-map-art{position:absolute!important;right:2%!important;top:0!important;width:58%!important;height:100%!important;opacity:.8!important;pointer-events:none!important}
+.hero .sg-map-art svg{width:100%!important;height:100%!important}
+.hero:after{content:none!important}
+main>.stats{display:grid!important;grid-column:1/-1!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 4!important}
+main>section.grid{display:grid!important;grid-column:1/-1!important;grid-template-columns:1.4fr 1fr!important;gap:18px!important}
+main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList){grid-column:span 6!important}
+main>#networkTopology{grid-column:span 8!important}
+main>#assetSummary{grid-column:span 4!important}
+main .panel,main>.stats>*{min-width:0!important}
+@media(max-width:1100px){
+main{width:calc(100% - 245px)!important;margin-left:225px!important;grid-template-columns:repeat(6,minmax(0,1fr))!important}
+main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 2!important}
+main>section.grid{grid-template-columns:1fr 1fr!important}
+}
+@media(max-width:700px){
+.sg-sidebar{position:relative!important;top:auto!important;left:auto!important;width:auto!important;height:auto!important;margin:10px!important}
+main{display:grid!important;grid-template-columns:1fr!important;width:auto!important;margin:14px!important}
+main>.hero{min-height:170px!important;padding:24px!important}
+.hero .sg-map-art{width:75%!important;opacity:.35!important}
+main>section,main>.stats,main>#threatOverview,main>#systemIntegrity,main>#threatModel,main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList),main>#networkTopology,main>#assetSummary,main>section.grid{grid-column:1/-1!important}
+main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+main>section.grid{grid-template-columns:1fr!important}
+}
+</style>
+<style id="sg-reference-row-fix">main>section.grid{display:grid!important;grid-template-columns:1.4fr 1fr!important;gap:18px!important}main>section.grid>div:first-child{grid-column:1!important}main>section.grid>#networkTopology{grid-column:2!important}main>section.grid>div:nth-child(2){grid-column:1/-1!important}@media(max-width:900px){main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}}</style>
+<style id="sg-brand-final-polish">
+.brand-logo{width:44px!important;height:44px!important;flex:0 0 44px!important;display:grid!important;place-items:center!important;border:1px solid #39d9ff!important;border-radius:13px!important;background:linear-gradient(145deg,#102f49,#071729)!important;box-shadow:0 0 18px #00bfff44!important}
+.brand-logo svg{width:29px!important;height:29px!important}
+.brand h1{font-size:20px!important;font-weight:750!important;letter-spacing:-.4px!important;color:#effaff!important;margin:0!important}
+.brand small{font-size:9px!important;letter-spacing:2px!important;color:#8baec5!important}
+.sg-side-logo{width:48px!important;height:48px!important;flex:0 0 48px!important;border:1px solid #39d9ff!important;border-radius:14px!important;background:radial-gradient(circle,#12618a,#071729)!important;box-shadow:0 0 12px #00dfff88, inset 0 0 12px #00bfff55!important}
+.sg-side-logo svg{width:30px!important;height:30px!important}
+</style>
+<style id="sg-final-reference-polish">main{grid-template-columns:repeat(12,minmax(0,1fr))!important}main>.stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 4!important}main>section.grid{grid-template-columns:1.4fr 1fr!important}main>section.grid>div:first-child{grid-column:1!important}main>section.grid>#networkTopology{grid-column:2!important}main>section.grid>div:nth-child(2){grid-column:1/-1!important}@media(max-width:900px){main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}}@media(max-width:700px){main{grid-template-columns:1fr!important}}</style>
+<style id="sg-reference-layout-correction">
+main{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:18px!important}
+main>.hero,main>.stats{grid-column:1/-1!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 4!important}
+main>section.grid{grid-column:1/-1!important;display:grid!important;grid-template-columns:1.4fr 1fr!important}
+main>section.grid>div{grid-column:auto!important}
+main>section.grid>div:nth-child(2){grid-column:1/-1!important}
+main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList){grid-column:span 6!important}
+main>#networkTopology{grid-column:span 8!important}
+main>#assetSummary{grid-column:span 4!important}
+@media(max-width:900px){
+main{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+main>.hero,main>.stats,main>section.grid,main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList),main>#networkTopology,main>#assetSummary{grid-column:1/-1!important}
+main>section.grid{grid-template-columns:1fr!important}
+main>section.grid>*{grid-column:1/-1!important}
+}
+@media(max-width:700px){
+main{grid-template-columns:1fr!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:1/-1!important}
+}
+</style>
+<style id="sg-fullscreen-final">
+*{box-sizing:border-box!important}
+html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important}
+header{
+ margin-left:200px!important;
+ width:calc(100% - 200px)!important;
+ max-width:none!important;
+ min-height:76px!important;
+ padding:12px 22px!important;
+ box-sizing:border-box!important
+}
+.sg-sidebar{
+ position:fixed!important;
+ left:0!important;
+ top:76px!important;
+ width:200px!important;
+ height:calc(100vh - 76px)!important;
+ overflow-y:auto!important;
+ scrollbar-width:none!important;
+ z-index:100!important
+}
+.sg-sidebar::-webkit-scrollbar{display:none!important}
+main{
+ display:grid!important;
+ grid-template-columns:repeat(12,minmax(0,1fr))!important;
+ width:calc(100% - 200px)!important;
+ max-width:none!important;
+ margin:20px 0 40px 200px!important;
+ padding:0 18px!important;
+ gap:18px!important;
+ min-width:0!important;
+ box-sizing:border-box!important
+}
+main>section{
+ min-width:0!important;
+ max-width:100%!important;
+ box-sizing:border-box!important
+}
+main>.hero{
+ grid-column:1/-1!important;
+ min-height:210px!important;
+ padding:36px 40px!important;
+ overflow:hidden!important
+}
+main>.stats{
+ grid-column:1/-1!important;
+ display:grid!important;
+ grid-template-columns:repeat(4,minmax(0,1fr))!important;
+ gap:16px!important;
+ width:100%!important
+}
+main>.stats>*{min-width:0!important;width:100%!important}
+main>#threatOverview,
+main>#systemIntegrity,
+main>#threatModel{grid-column:span 4!important}
+main>section.grid{
+ grid-column:1/-1!important;
+ display:grid!important;
+ grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)!important;
+ gap:18px!important;
+ min-width:0!important
+}
+main>section.grid>*{min-width:0!important;width:100%!important}
+main>#breachChecker,
+main>section.panel:has(#loginHistoryList),
+main>#securityEventsSummary,
+main>section.activity,
+main>section.panel:has(#deviceList){grid-column:span 6!important}
+main>#networkTopology{grid-column:span 8!important}
+main>#assetSummary{grid-column:span 4!important}
+main .panel{min-width:0!important;max-width:100%!important}
+.hero .sg-map-art{width:58%!important;opacity:.72!important}
+@media(max-width:1000px){
+ header{margin-left:180px!important;width:calc(100% - 180px)!important}
+ .sg-sidebar{width:180px!important}
+ main{width:calc(100% - 180px)!important;margin-left:180px!important}
+ main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 6!important}
+ main>section.grid{grid-template-columns:1fr!important}
+ main>section.grid>*{grid-column:1/-1!important}
+ main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList),main>#networkTopology,main>#assetSummary{grid-column:1/-1!important}
+}
+@media(max-width:700px){
+ header{margin-left:0!important;width:100%!important}
+ .sg-sidebar{position:relative!important;top:auto!important;left:auto!important;width:auto!important;height:auto!important;margin:8px!important}
+ main{width:100%!important;margin:14px 0!important;padding:0 12px!important;grid-template-columns:1fr!important}
+ main>.hero,main>.stats,main>#threatOverview,main>#systemIntegrity,main>#threatModel,main>section.grid,main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.activity,main>section.panel:has(#deviceList),main>#networkTopology,main>#assetSummary{grid-column:1/-1!important}
+ main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+</style>
+<style id="sg-alert-network-grid">main>section.grid{display:grid!important;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)!important;gap:18px!important;align-items:start!important}main>section.grid>div:first-child{grid-column:1!important}main>section.grid>#networkTopology{grid-column:2!important}main>section.grid>div:nth-child(3){grid-column:1/-1!important}@media(max-width:900px){main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}}</style><style id="sg-reference-final-complete">@keyframes sgPulse{0%,100%{opacity:.45;filter:drop-shadow(0 0 3px #00cfff)}50%{opacity:1;filter:drop-shadow(0 0 13px #00dfff)}}@keyframes sgFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes sgScan{0%{background-position:0 0}100%{background-position:0 500px}}@keyframes sgGlow{0%,100%{box-shadow:0 0 8px #00bfff22,inset 0 0 12px #00bfff08}50%{box-shadow:0 0 24px #00bfff44,inset 0 0 20px #00bfff12}}body{background:radial-gradient(ellipse at 65% 15%,#10365a 0%,#07182b 45%,#030b16 100%)!important;color:#d9efff!important}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(#19baff0a 1px,transparent 1px),linear-gradient(90deg,#19baff0a 1px,transparent 1px),radial-gradient(circle at 20% 30%,#00bfff16 1px,transparent 2px),radial-gradient(circle at 75% 65%,#00bfff18 1px,transparent 2px);background-size:42px 42px,42px 42px,110px 110px,145px 145px;animation:sgScan 24s linear infinite}header,.sg-sidebar,main,footer{position:relative;z-index:1}.sg-sidebar{background:linear-gradient(180deg,#071a2c,#06111f)!important;border-right:1px solid #19bfff55!important;box-shadow:8px 0 30px #0005!important}.sg-sidebar a{transition:.25s!important;border-radius:8px!important}.sg-sidebar a:hover{background:#0b3450!important;color:#53e5ff!important;box-shadow:inset 3px 0 #27dfff,0 0 15px #00bfff22!important}.hero{position:relative!important;overflow:hidden!important;background:linear-gradient(110deg,#0b2945ee,#06172bee)!important;border:1px solid #22cfff77!important;box-shadow:0 0 30px #00aaff22,inset 0 0 35px #00aaff12!important}.sg-map-art{opacity:.8!important;filter:brightness(1.35) saturate(1.35)!important}.sg-map-art svg{filter:drop-shadow(0 0 12px #00cfff55)!important}.hero h1,.hero h2{position:relative;z-index:2;text-shadow:0 0 20px #00cfff55!important}.stats .card{position:relative!important;overflow:hidden!important;background:linear-gradient(145deg,#102e49dd,#071525ee)!important;border:1px solid #20caff88!important;backdrop-filter:blur(12px)!important;box-shadow:0 10px 30px #0005,inset 0 1px #ffffff12!important;transition:transform .25s,box-shadow .25s!important}.stats .card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#20dfff;box-shadow:0 0 15px #00cfff}.stats .card:hover{transform:translateY(-5px)!important;box-shadow:0 0 28px #00bfff44!important}.stat-value{color:#62e7ff!important;text-shadow:0 0 16px #00bfff66!important}#threatOverview,#systemIntegrity,#threatModel,.panel{background:linear-gradient(145deg,#0d2942ed,#071625f5)!important;border:1px solid #20bfff55!important;border-radius:16px!important;box-shadow:0 10px 28px #0005,inset 0 1px #ffffff0c!important;backdrop-filter:blur(10px)!important;overflow:hidden}#threatOverview,#systemIntegrity,#threatModel{animation:sgGlow 5s ease-in-out infinite}#threatOverview h3,#systemIntegrity h3,#threatModel h3,.panel h3{color:#4cddff!important;text-shadow:0 0 12px #00bfff33!important;letter-spacing:.7px!important}main>section.grid{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:18px!important;align-items:stretch!important}main>section.grid>div:first-child{grid-column:1!important}main>section.grid>#networkTopology{grid-column:2!important}main>section.grid>div:nth-child(3){grid-column:1/-1!important}#networkTopology{padding:0!important;border-color:#22d7ff88!important;box-shadow:0 0 24px #00bfff22!important}#networkTopology>h3{padding:18px 20px!important;margin:0!important;border-bottom:1px solid #20bfff44!important}#networkTopology .network-stage{position:relative!important;overflow:hidden!important;min-height:250px!important;background:radial-gradient(ellipse at center,#10446a 0%,#09243b 48%,#061525 100%)!important;border:1px solid #20caff44!important;border-radius:12px!important}#networkTopology .network-stage:before{content:"";position:absolute;inset:8%;border:1px dashed #27dfff44;border-radius:50%;box-shadow:0 0 35px #00bfff22,inset 0 0 35px #00bfff18;pointer-events:none}#networkTopology .network-server{position:relative!important;z-index:2;background:linear-gradient(145deg,#0c4262,#071d33)!important;border:1px solid #4beaff!important;box-shadow:0 0 28px #00cfff66!important;animation:sgFloat 4s ease-in-out infinite}#networkTopology .network-pulse,#networkTopology .network-signal{animation:sgPulse 1.8s ease-in-out infinite!important;background:#45eaff!important}#networkTopology .network-link{filter:drop-shadow(0 0 8px #00cfff)!important}#networkTopology .network-nodes{position:relative;z-index:2}.services{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important;gap:12px!important}.service{background:linear-gradient(135deg,#102d47,#091b2d)!important;border:1px solid #1c9bc455!important;border-radius:12px!important;padding:14px!important;transition:.25s!important}.service:hover{border-color:#36dcff!important;box-shadow:0 0 18px #00bfff33!important;transform:translateY(-3px)}.service-icon{color:#4ce5ff!important;text-shadow:0 0 12px #00cfff88!important}.service-status{color:#55edb4!important}#breachChecker,.activity,#securityEventsSummary,#assetSummary,main>section.panel:has(#loginHistoryList),main>section.panel:has(#deviceList){border:1px solid #20bfff55!important;border-radius:16px!important;background:linear-gradient(145deg,#0d2942ed,#071625f5)!important;box-shadow:0 10px 28px #0005!important}#alertList>*,#loginHistoryList>*,#deviceList>*{border-bottom:1px solid #1d789944!important}button,.btn{transition:.2s!important}button:hover,.btn:hover{box-shadow:0 0 18px #00bfff55!important;transform:translateY(-2px)}footer{text-align:center!important;color:#8bb8d0!important;border-top:1px solid #1c9bc444!important}@media(max-width:900px){main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}}@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hero{padding:22px!important}main{padding:12px!important}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}</style><style id="sg-lower-sections-finish">main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.panel.activity,main>section.panel:has(#deviceList),main>#assetSummary{grid-column:1/-1!important;width:100%!important;min-width:0!important;margin:0 0 18px!important;padding:20px!important;box-sizing:border-box!important;background:linear-gradient(145deg,#0d2942ed,#071625f5)!important;border:1px solid #20bfff55!important;border-radius:16px!important;box-shadow:0 10px 28px #0005,inset 0 1px #ffffff0c!important;color:#d9efff!important}main>#breachChecker input{background:#071a2b!important;color:#e5f7ff!important;border:1px solid #269acb!important}main>#assetSummary strong{display:inline-block;color:#5ce8ff!important;font-size:25px!important;margin-left:8px;text-shadow:0 0 12px #00bfff66}main .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}main .panel-head span{color:#55cde9!important;font-size:11px!important;letter-spacing:1px}</style><style id="sg-final-layout-override">main{display:block!important;width:calc(100% - 220px)!important;margin-left:220px!important;max-width:none!important;padding:24px!important;box-sizing:border-box!important}main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}main>.grid{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:18px!important}main>.grid>*{min-width:0!important}main>.grid>div:first-child{grid-column:1!important}main>.grid>#networkTopology{grid-column:2!important}main>.grid>div:nth-child(3){grid-column:1/-1!important}main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.panel.activity,main>section.panel:has(#deviceList),main>#assetSummary{display:block!important;clear:both!important}footer{margin-left:220px!important;width:calc(100% - 220px)!important;box-sizing:border-box!important}@media(max-width:900px){main{width:100%!important;margin-left:0!important;padding:16px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}main>.grid{grid-template-columns:1fr!important}main>.grid>*{grid-column:1/-1!important}footer{margin-left:0!important;width:100%!important}}</style><style id="sg-one-final-master">*{box-sizing:border-box!important}html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important;margin:0!important}.sg-sidebar{position:fixed!important;left:0!important;top:76px!important;transform:none!important;width:210px!important;min-width:210px!important;height:calc(100vh - 76px)!important;margin:0!important;padding:22px 14px!important;overflow-y:auto!important;z-index:999!important}header{position:relative!important;margin:0 0 0 210px!important;width:calc(100% - 210px)!important;min-height:76px!important}main{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:18px!important;width:calc(100% - 210px)!important;max-width:none!important;margin:20px 0 40px 210px!important;padding:0 22px!important;min-width:0!important}main>*{min-width:0!important;max-width:100%!important}main>.hero,main>.stats,main>section.grid{grid-column:1/-1!important}main>.hero{min-height:230px!important;position:relative!important}main>.hero .sg-map-art{position:absolute!important;right:2%!important;top:0!important;width:62%!important;height:100%!important;opacity:.8!important;pointer-events:none!important}main>.hero .sg-map-art svg{width:100%!important;height:100%!important}main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}main>.stats>.card{min-width:0!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 4!important;margin:0!important;min-width:0!important}main>section.grid{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:18px!important}main>section.grid>div:first-child{grid-column:1!important}main>section.grid>#networkTopology{grid-column:2!important}main>section.grid>div:last-child{grid-column:1/-1!important}main>#breachChecker,main>section.panel:has(#loginHistoryList),main>#securityEventsSummary,main>section.panel.activity,main>section.panel:has(#deviceList),main>#assetSummary{grid-column:1/-1!important;width:100%!important;margin:0!important}footer{margin-left:210px!important;width:calc(100% - 210px)!important}@media(max-width:900px){.sg-sidebar{width:180px!important;min-width:180px!important}header{margin-left:180px!important;width:calc(100% - 180px)!important}main{margin-left:180px!important;width:calc(100% - 180px)!important;padding:0 14px!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:1/-1!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}footer{margin-left:180px!important;width:calc(100% - 180px)!important}}@media(max-width:600px){.sg-sidebar{position:relative!important;top:auto!important;width:100%!important;height:auto!important;margin:0!important}header,main,footer{margin-left:0!important;width:100%!important}main{padding:12px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}</style><style id="sg-real-shield-design">.hero{position:relative!important;isolation:isolate!important;overflow:hidden!important;min-height:175px!important;height:175px!important;padding:20px 30px!important;display:block!important;background:linear-gradient(105deg,#061a35,#082c50 55%,#061a35)!important;border:1px solid #19cfff!important;box-shadow:0 0 25px #00bfff33,inset 0 0 35px #00bfff18!important}.hero>.sg-hero-shield{position:absolute!important;left:7%!important;top:50%!important;transform:translateY(-50%)!important;width:clamp(85px,9vw,120px)!important;z-index:3!important}.hero>.sg-map-art{position:absolute!important;left:auto!important;right:1%!important;top:0!important;width:53%!important;height:100%!important;opacity:.65!important;z-index:1!important;pointer-events:none!important}.hero>.sg-map-art svg{width:100%!important;height:100%!important;object-fit:contain!important}.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){position:absolute!important;left:23%!important;top:50%!important;transform:translateY(-50%)!important;width:43%!important;z-index:2!important;text-align:left!important}.hero h2{font-size:clamp(22px,2.5vw,34px)!important;margin:0 0 8px!important;white-space:nowrap!important}.hero p{font-size:15px!important;margin:0!important}.hero .live{position:absolute!important;right:22px!important;top:18px!important;z-index:4!important}@media(max-width:700px){.hero{height:210px!important;min-height:210px!important}.hero>.sg-hero-shield{left:4%!important;width:70px!important}.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:25%!important;width:70%!important}.hero h2{font-size:19px!important;white-space:normal!important}.hero p{font-size:12px!important}.hero>.sg-map-art{width:65%!important;opacity:.3!important}}</style>
+<style id="sg-header-reference-design">header{min-height:82px!important;padding:12px 28px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:20px!important;background:linear-gradient(100deg,#071a30 0%,#0b2945 55%,#07182b 100%)!important;border-bottom:1px solid #20cfff88!important;box-shadow:0 5px 24px #00101f99,inset 0 -1px #28cfff22!important}header .brand{display:flex!important;align-items:center!important;gap:13px!important;min-width:0!important}header .brand-logo{width:46px!important;height:46px!important;display:grid!important;place-items:center!important;border:1px solid #35dfff!important;border-radius:12px!important;background:linear-gradient(145deg,#103b59,#071a2d)!important;box-shadow:0 0 18px #00bfff44!important}header .brand-logo svg{width:32px!important;height:32px!important}header .brand h1{margin:0!important;color:#e4f8ff!important;font-size:21px!important;letter-spacing:1px!important}header .brand small{display:block!important;margin-top:4px!important;color:#55cfee!important;font-size:10px!important;letter-spacing:1.5px!important}header .header-right{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:22px!important;flex-wrap:wrap!important}header .status{padding:9px 15px!important;border:1px solid #35e6b088!important;border-radius:20px!important;background:#073b3544!important;color:#61efbd!important;font-size:11px!important;font-weight:700!important;letter-spacing:1px!important;box-shadow:0 0 14px #00d99b22!important}header #sgClock{color:#8bdfff!important;font-size:12px!important;font-weight:600!important}@media(max-width:700px){header{padding:12px!important;gap:10px!important;flex-wrap:wrap!important}header .header-right{gap:10px!important}header .brand h1{font-size:18px!important}}</style><style id="sg-sidebar-reference-design">.sg-sidebar{width:210px!important;min-width:210px!important;padding:22px 13px!important;background:linear-gradient(180deg,#071a2e,#061323 65%,#081b30)!important;border-right:1px solid #1e9fcf88!important;box-shadow:8px 0 28px #0006!important}.sg-side-brand{display:flex!important;align-items:center!important;gap:11px!important;padding:0 5px 22px!important;margin-bottom:20px!important;border-bottom:1px solid #1c739655!important}.sg-side-logo{width:42px!important;height:42px!important;flex:0 0 42px!important;display:grid!important;place-items:center!important;border:1px solid #35dfff!important;border-radius:12px!important;background:linear-gradient(145deg,#103b59,#071a2d)!important;box-shadow:0 0 16px #00bfff44!important}.sg-side-logo svg{width:29px!important;height:29px!important}.sg-side-brand strong{display:block!important;color:#e4f8ff!important;font-size:15px!important;letter-spacing:.5px!important}.sg-side-brand small{display:block!important;margin-top:4px!important;color:#53cbe9!important;font-size:9px!important;letter-spacing:1px!important}.sg-sidebar>a{display:flex!important;align-items:center!important;gap:10px!important;min-height:42px!important;padding:10px 12px!important;margin:5px 0!important;border:1px solid transparent!important;border-radius:9px!important;color:#a9c8dc!important;font-size:12px!important;font-weight:600!important;text-decoration:none!important;transition:.2s!important}.sg-sidebar>a:hover,.sg-sidebar>a[href="#threatOverview"]{color:#59e2ff!important;background:linear-gradient(90deg,#0d4260aa,#0a294455)!important;border-color:#24cfff55!important;box-shadow:inset 3px 0 #30dfff,0 0 14px #00bfff18!important}.sg-sidebar-bottom{margin-top:28px!important;padding:15px 7px 5px!important;border-top:1px solid #1c739655!important}.sg-status-line{color:#63e9b9!important;font-size:10px!important;font-weight:700!important;letter-spacing:.8px!important}.sg-status-dot{display:inline-block!important;width:7px!important;height:7px!important;margin-right:7px!important;border-radius:50%!important;background:#4df0ae!important;box-shadow:0 0 10px #4df0ae!important}.sg-bottom-brand{margin-top:16px!important;color:#75d9f2!important;font-size:11px!important;font-weight:700!important;letter-spacing:1px!important}.sg-bottom-brand small{display:block!important;margin-top:5px!important;color:#668ba6!important;font-size:8px!important;letter-spacing:1px!important}@media(max-width:600px){.sg-sidebar{width:100%!important;min-width:0!important}}</style><style id="sg-statistics-reference-design">main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;margin:0 0 20px!important}.stats>.card{position:relative!important;min-height:135px!important;padding:20px!important;overflow:hidden!important;border:1px solid #269bc766!important;border-radius:15px!important;background:linear-gradient(145deg,#102e49,#07182b)!important;box-shadow:0 9px 25px #0005,inset 0 1px #ffffff12!important}.stats>.card:after{content:"";position:absolute;right:-28px;top:-35px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#21cfff22,transparent 70%)!important;pointer-events:none}.stats>.card:nth-child(1){border-top:2px solid #ff657b!important}.stats>.card:nth-child(2){border-top:2px solid #ffad55!important}.stats>.card:nth-child(3){border-top:2px solid #4ee0a1!important}.stats>.card:nth-child(4){border-top:2px solid #39cfff!important}.stats .stat-label{position:relative!important;z-index:1!important;color:#a9c8dd!important;font-size:12px!important;font-weight:600!important;letter-spacing:.4px!important}.stats .stat-value{position:relative!important;z-index:1!important;margin-top:13px!important;color:#e5faff!important;font-size:34px!important;font-weight:800!important;text-shadow:0 0 16px #00bfff44!important}.stats>.card:nth-child(1) .stat-value{color:#ff8292!important;text-shadow:0 0 15px #ff536644!important}.stats>.card:nth-child(2) .stat-value{color:#ffbd72!important}.stats>.card:nth-child(3) .stat-value{color:#62e8b0!important}.stats>.card:nth-child(4) .stat-value{color:#62dcff!important}@media(max-width:900px){main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:420px){main>.stats{grid-template-columns:1fr!important}}</style><style id="sg-threat-cards-reference-design">main>#threatOverview,main>#systemIntegrity,main>#threatModel{position:relative!important;min-width:0!important;min-height:190px!important;margin:0!important;padding:22px!important;overflow:hidden!important;border:1px solid #218dbb77!important;border-radius:16px!important;background:linear-gradient(145deg,#102d49,#07182b)!important;box-shadow:0 10px 28px #0006,inset 0 1px #ffffff12!important}main>#threatOverview{border-top:2px solid #ff687b!important}main>#systemIntegrity{border-top:2px solid #4be0a0!important}main>#threatModel{border-top:2px solid #38cfff!important}main>#threatOverview h3,main>#systemIntegrity h3,main>#threatModel h3{margin:0 0 17px!important;color:#e0f5ff!important;font-size:15px!important;letter-spacing:.5px!important}main>#threatOverview{box-shadow:inset 0 3px 25px #ff536611,0 10px 28px #0006!important}main>#systemIntegrity{box-shadow:inset 0 3px 25px #35e69b11,0 10px 28px #0006!important}main>#threatModel{box-shadow:inset 0 3px 25px #25cfff11,0 10px 28px #0006!important}main>#threatOverview>*:not(h3),main>#systemIntegrity>*:not(h3),main>#threatModel>*:not(h3){position:relative!important;z-index:1!important}main>#threatOverview strong,main>#threatOverview .value{color:#ff8292!important}main>#systemIntegrity strong,main>#systemIntegrity .value{color:#62e8b0!important}main>#threatModel strong,main>#threatModel .value{color:#62dcff!important}@media(max-width:900px){main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:1/-1!important}}</style><style id="sg-alert-network-reference-design">main>section.grid{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:18px!important;align-items:stretch!important}main>section.grid>div:first-child{grid-column:1!important;min-width:0!important;padding:20px!important;border:1px solid #249bc477!important;border-radius:16px!important;background:linear-gradient(145deg,#102d49,#07182b)!important;box-shadow:0 10px 28px #0005!important}main>section.grid>#networkTopology{grid-column:2!important;min-width:0!important;padding:0!important;border:1px solid #25cfff88!important;border-radius:16px!important;background:linear-gradient(145deg,#102d49,#07182b)!important;box-shadow:0 0 25px #00bfff22!important;overflow:hidden!important}main>section.grid>div:first-child h3{color:#58dcff!important;font-size:15px!important;letter-spacing:.7px!important}#alertList>*{padding:12px!important;margin:7px 0!important;border-bottom:1px solid #24779b55!important;border-radius:8px!important;background:#0b2138aa!important}#networkTopology>h3{padding:18px 20px!important;margin:0 0 12px!important;color:#58dcff!important;border-bottom:1px solid #249bc455!important;font-size:15px!important;letter-spacing:.7px!important}#networkTopology .network-stage{min-height:270px!important;margin:14px!important;border:1px solid #26bfe866!important;border-radius:13px!important;background:radial-gradient(ellipse at center,#10446a,#09243b 55%,#061525)!important;box-shadow:inset 0 0 35px #00bfff22!important}#networkTopology .network-server{border:1px solid #4beaff!important;box-shadow:0 0 25px #00cfff66!important}#networkTopology .network-pulse,#networkTopology .network-signal{filter:drop-shadow(0 0 7px #27dcff)!important}@media(max-width:900px){main>section.grid{grid-template-columns:1fr!important}main>section.grid>div:first-child,main>section.grid>#networkTopology{grid-column:1/-1!important}}</style><style id="sg-services-breach-reference-design">.services{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}.service{position:relative!important;min-width:0!important;padding:17px!important;border:1px solid #269bc766!important;border-radius:13px!important;background:linear-gradient(145deg,#102f4b,#081a2d)!important;box-shadow:0 7px 20px #0004!important}.service-icon{width:38px!important;height:38px!important;display:grid!important;place-items:center!important;border:1px solid #25cfff77!important;border-radius:10px!important;background:#0b3a5555!important;color:#62e4ff!important;font-weight:800!important}.service-info strong{color:#e0f5ff!important;font-size:13px!important}.service-info small{color:#91b5ca!important;font-size:11px!important}.service-status{color:#5ce9b3!important;font-size:10px!important;font-weight:800!important;letter-spacing:.7px!important}#breachChecker{padding:22px!important;border:1px solid #24bfff77!important;border-radius:16px!important;background:linear-gradient(145deg,#102d49,#07182b)!important;box-shadow:0 10px 28px #0005!important}#breachChecker h3{color:#58dcff!important;letter-spacing:.6px!important}#breachChecker input{min-height:42px!important;padding:10px 13px!important;border:1px solid #249bc9!important;border-radius:8px!important;background:#061a2d!important;color:#e5f7ff!important}#breachChecker button{min-height:40px!important;border:1px solid #25cfff!important;border-radius:8px!important;background:linear-gradient(100deg,#087ba5,#075078)!important;color:#fff!important;font-weight:700!important}#breachChecker p{color:#a9c8dc!important}@media(max-width:900px){.services{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:550px){.services{grid-template-columns:1fr!important}}</style><style id="sg-monitoring-panels-reference-design">main>section.panel:has(#loginHistoryList),main>section.panel.activity,main>section.panel:has(#deviceList),main>#securityEventsSummary,main>#assetSummary{width:100%!important;min-width:0!important;margin:0 0 18px!important;padding:21px!important;border:1px solid #249bc477!important;border-radius:16px!important;background:linear-gradient(145deg,#102d49,#07182b)!important;box-shadow:0 10px 27px #0005!important;overflow:hidden!important}main>section.panel:has(#loginHistoryList) h3,main>section.panel.activity h3,main>section.panel:has(#deviceList) h3,main>#securityEventsSummary h3,main>#assetSummary h3{color:#58dcff!important;font-size:15px!important;letter-spacing:.6px!important}main #loginHistoryList>*,main #userActivityList>*,main #deviceList>*,main #alertList>*{padding:12px!important;margin:6px 0!important;border:1px solid #1b719544!important;border-radius:8px!important;background:#0a2138aa!important;color:#c8e5f4!important}main .panel-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;flex-wrap:wrap!important;padding-bottom:13px!important;border-bottom:1px solid #1c789b55!important;margin-bottom:15px!important}main .panel-head span{color:#55cde9!important;font-size:10px!important;font-weight:700!important;letter-spacing:1px!important}main>#assetSummary strong{color:#62e5ff!important;font-size:25px!important;text-shadow:0 0 12px #00bfff55!important}main>section.panel:has(#loginHistoryList) table,main>section.panel:has(#deviceList) table{width:100%!important;border-collapse:collapse!important}main>section.panel:has(#loginHistoryList) th,main>section.panel:has(#deviceList) th{color:#61dfff!important;background:#0a2942!important}main>section.panel:has(#loginHistoryList) td,main>section.panel:has(#deviceList) td{color:#c6e3f2!important;border-bottom:1px solid #1c719955!important}@media(max-width:700px){main>section.panel:has(#loginHistoryList),main>section.panel.activity,main>section.panel:has(#deviceList),main>#securityEventsSummary,main>#assetSummary{padding:14px!important;overflow-x:auto!important}}</style><style id="sg-final-responsive-reference-design">html,body{max-width:100%!important;overflow-x:hidden!important}main{row-gap:18px!important}main>*{min-width:0!important;box-sizing:border-box!important}footer{margin-left:210px!important;width:calc(100% - 210px)!important;padding:22px!important;text-align:center!important;color:#8fb8d0!important;background:linear-gradient(90deg,#07182b,#0b2942,#07182b)!important;border-top:1px solid #249bc455!important;font-size:11px!important;letter-spacing:.4px!important}button,.btn{border-radius:8px!important}input,select,textarea{max-width:100%!important;box-sizing:border-box!important}img,svg{max-width:100%!important}@media(max-width:900px){main{margin-left:180px!important;width:calc(100% - 180px)!important;padding:0 14px!important}footer{margin-left:180px!important;width:calc(100% - 180px)!important}}@media(max-width:600px){.sg-sidebar{position:relative!important;top:auto!important;left:auto!important;width:100%!important;min-width:0!important;height:auto!important;max-height:none!important;padding:12px!important}.sg-sidebar-bottom{margin-top:12px!important}header,main,footer{margin-left:0!important;width:100%!important}main{display:block!important;padding:12px!important;margin:12px 0 25px!important}main>*{margin-bottom:15px!important}main>.stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{width:100%!important}main>section.grid{display:grid!important;grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}footer{padding:18px 10px!important}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}</style><style id="sg-final-visual-consistency">main h2,main h3{font-family:Segoe UI,Arial,sans-serif!important;letter-spacing:.45px!important}main .panel,main>#threatOverview,main>#systemIntegrity,main>#threatModel{color:#d9efff!important}main button,main .btn{padding:9px 15px!important;border:1px solid #269fc9!important;border-radius:8px!important;background:linear-gradient(120deg,#0c5278,#093653)!important;color:#e8faff!important;font-weight:700!important;cursor:pointer!important}main input,main select,main textarea{border:1px solid #247da5!important;border-radius:8px!important;background:#071b2e!important;color:#e5f7ff!important;padding:10px 12px!important}main input:focus,main select:focus,main textarea:focus{outline:2px solid #27cfff55!important;border-color:#35dfff!important}main table{width:100%!important;border-collapse:collapse!important}main th{padding:12px!important;color:#5cddff!important;text-align:left!important;border-bottom:1px solid #249bc477!important;background:#0b2942!important}main td{padding:11px!important;color:#c9e3f0!important;border-bottom:1px solid #1d668544!important}main .panel-head h3{margin:0!important}main .panel-head span{white-space:nowrap!important}::selection{background:#087da5!important;color:#fff!important}</style><style id="sg-network-server-text-fix">.network-server{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:7px!important;text-align:center!important;min-width:150px!important;min-height:105px!important;padding:14px!important;box-sizing:border-box!important}.network-server strong,.network-server small{display:block!important;position:static!important;transform:none!important;line-height:1.4!important;white-space:nowrap!important;margin:0!important}.network-server strong{font-size:12px!important;letter-spacing:.5px!important}.network-server small{font-size:10px!important;color:#69d9f5!important}</style><style id="sg-two-shields-final">
+.sg-side-logo{width:48px!important;height:48px!important;flex:0 0 48px!important;display:grid!important;place-items:center!important;border:1px solid #39dfff!important;border-radius:14px!important;background:radial-gradient(circle at 50% 35%,#145477,#071729 78%)!important;box-shadow:0 0 18px #00cfff66,inset 0 0 14px #00bfff33!important}
+.sg-side-logo svg{width:31px!important;height:31px!important;filter:drop-shadow(0 0 5px #00dfff)!important}
+.sg-side-logo svg path{stroke:#55eaff!important}
+.hero:after,.hero:before{content:none!important;display:none!important}
+.hero>.sg-hero-shield{width:clamp(90px,9vw,116px)!important;left:7%!important;top:50%!important;transform:translateY(-50%)!important;filter:drop-shadow(0 0 10px #00cfff99)!important;animation:sgShieldFloat 3.5s ease-in-out infinite!important}
+.hero>.sg-hero-shield svg{display:block!important;width:100%!important;height:auto!important}
+.hero>.sg-hero-shield svg path:first-child{fill:#082c49!important;stroke:#45e5ff!important;stroke-width:4!important}
+.hero>.sg-hero-shield svg path:last-child{stroke:#9af6ff!important;stroke-width:7!important;filter:drop-shadow(0 0 5px #20dfff)!important}
+@keyframes sgShieldFloat{0%,100%{filter:drop-shadow(0 0 8px #00cfff77)}50%{filter:drop-shadow(0 0 18px #00dfffcc)}}
+@media(max-width:700px){.hero>.sg-hero-shield{width:70px!important;left:4%!important}}
+</style><style id="sg-alignment-final">
+.sg-side-brand{display:flex!important;align-items:center!important;gap:9px!important;width:100%!important;min-width:0!important;padding:10px 3px 20px!important}
+.sg-side-logo{width:42px!important;height:42px!important;flex:0 0 42px!important;display:grid!important;place-items:center!important}
+.sg-side-logo svg{width:28px!important;height:28px!important}
+.sg-side-brand>div:last-child{min-width:0!important}
+.sg-side-brand strong{font-size:15px!important;white-space:nowrap!important}
+.sg-side-brand small{font-size:7px!important;letter-spacing:.6px!important;white-space:nowrap!important}
+.hero{height:190px!important;min-height:190px!important;position:relative!important}
+.hero>.sg-hero-shield{position:absolute!important;left:6%!important;top:50%!important;transform:translateY(-50%)!important;width:90px!important}
+.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){position:absolute!important;left:21%!important;top:50%!important;transform:translateY(-50%)!important;width:48%!important;text-align:left!important}
+.hero h2{white-space:normal!important;margin:0 0 9px!important}
+.hero .live{position:absolute!important;right:20px!important;top:18px!important}
+@media(max-width:700px){.hero{height:210px!important}.hero>.sg-hero-shield{left:4%!important;width:65px!important}.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:24%!important;width:70%!important}}
+</style>
+<style id="sg-last-reference-match">
+header{position:relative!important;margin:0!important;width:100%!important;min-height:88px!important;padding:10px 24px!important;background:linear-gradient(100deg,#06162c,#0b3154,#06162c)!important;border-bottom:1px solid #19dfff!important;box-shadow:0 3px 28px #00bfff55!important}
+.sg-sidebar{position:fixed!important;left:0!important;top:89px!important;width:153px!important;min-width:153px!important;height:calc(100vh - 89px)!important;display:flex!important;flex-direction:column!important;padding:16px 8px!important;background:linear-gradient(180deg,#082344,#06152c)!important;border-right:1px solid #20cfff!important;box-shadow:0 0 25px #008cff33!important}
+.sg-sidebar>a{order:1!important;min-height:43px!important;margin:4px 0!important;padding:10px 9px!important;font-size:12px!important}
+.sg-sidebar-bottom{order:2!important;margin-top:auto!important}
+.sg-side-brand{order:3!important;display:flex!important;align-items:center!important;gap:9px!important;margin-top:12px!important;padding:12px 2px!important;border-top:1px solid #20bfff66!important}
+.sg-side-logo{width:50px!important;height:50px!important;flex:0 0 50px!important;border:1px solid #22dcff!important;box-shadow:0 0 22px #00cfff99,inset 0 0 16px #00bfff55!important}
+.sg-side-logo svg{width:36px!important;height:36px!important;filter:drop-shadow(0 0 9px #00dfff)!important}
+.sg-side-brand strong{color:#f0fcff!important;font-size:14px!important;text-shadow:0 0 12px #00cfff77!important}
+.sg-side-brand small{color:#50e3ff!important;font-size:7px!important}
+main{display:grid!important;width:calc(100% - 153px)!important;margin:18px 0 35px 153px!important;padding:0 18px!important;gap:16px!important;grid-template-columns:repeat(12,minmax(0,1fr))!important}
+main>.hero,main>.stats,main>section.grid{grid-column:1/-1!important}
+main>.hero{height:145px!important;min-height:145px!important;padding:16px!important;border:1px solid #20dfff!important;background:linear-gradient(105deg,#06234a,#0b3760,#061a36)!important;box-shadow:0 0 28px #00bfff66,inset 0 0 35px #00bfff33!important}
+.hero>.sg-hero-shield{left:3%!important;width:95px!important;filter:brightness(1.5) drop-shadow(0 0 16px #00dfff)!important}
+.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:14%!important;width:53%!important}
+.hero h2{color:#f1fcff!important;font-size:clamp(21px,2.3vw,32px)!important;text-shadow:0 0 18px #00cfff99!important}
+.hero p{color:#d2efff!important}
+.hero>.sg-map-art{right:1%!important;width:53%!important;opacity:1!important;filter:brightness(1.8) saturate(1.7) drop-shadow(0 0 12px #00cfff)!important}
+.hero .live{right:18px!important;top:18px!important;box-shadow:0 0 22px #00ffc477!important}
+main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
+main>.stats>.card,main>#threatOverview,main>#systemIntegrity,main>#threatModel,main>section.grid>div:first-child,main>section.grid>#networkTopology,main>section.panel{border-color:#25dfff!important;box-shadow:0 0 18px #00bfff44,inset 0 0 22px #00bfff16!important}
+main>.stats>.card{background:linear-gradient(145deg,#103c62,#071b35)!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:span 4!important}
+main>section.grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important}
+main>section.grid>div:first-child{grid-column:1!important}
+main>section.grid>#networkTopology{grid-column:2!important}
+.stat-value{filter:brightness(1.35)!important;text-shadow:0 0 18px currentColor!important}
+main h3{color:#72eaff!important;text-shadow:0 0 12px #00cfff77!important}
+@media(max-width:900px){.sg-sidebar{width:180px!important;min-width:180px!important}main{width:calc(100% - 180px)!important;margin-left:180px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}main>#threatOverview,main>#systemIntegrity,main>#threatModel{grid-column:1/-1!important}main>section.grid{grid-template-columns:1fr!important}main>section.grid>*{grid-column:1/-1!important}}
+@media(max-width:600px){.sg-sidebar{position:relative!important;top:auto!important;width:100%!important;height:auto!important}main{width:100%!important;margin:12px 0!important;padding:12px!important}.hero{height:190px!important}.hero>.sg-hero-shield{width:65px!important}.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:23%!important;width:72%!important}}
+</style>
+<style id="sg-sidebar-spacing-final">
+.sg-sidebar{width:205px!important;min-width:205px!important;padding:24px 13px!important;gap:0!important}
+.sg-sidebar>a{display:flex!important;align-items:center!important;gap:12px!important;width:100%!important;min-height:46px!important;padding:12px 13px!important;margin:5px 0!important;font-size:12px!important;white-space:nowrap!important}
+.sg-sidebar-bottom{margin-top:auto!important;padding:18px 8px 12px!important}
+.sg-side-brand{margin-top:14px!important;padding:16px 4px 8px!important;gap:10px!important}
+.sg-side-brand strong{font-size:14px!important}
+.sg-side-brand small{font-size:8px!important;white-space:normal!important;line-height:1.5!important}
+@media(min-width:901px){main{width:calc(100% - 205px)!important;margin-left:205px!important}footer{margin-left:205px!important;width:calc(100% - 205px)!important}}
+@media(max-width:900px) and (min-width:601px){.sg-sidebar{width:180px!important;min-width:180px!important}main{width:calc(100% - 180px)!important;margin-left:180px!important}}
+</style>
+<style id="sg-hero-alignment-final">
+.hero{height:175px!important;min-height:175px!important;padding:18px 24px!important}
+.hero>.sg-hero-shield{left:4%!important;width:100px!important;top:50%!important;transform:translateY(-50%)!important;z-index:3!important}
+.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:19%!important;width:43%!important;top:50%!important;transform:translateY(-50%)!important;z-index:3!important}
+.hero h2{font-size:clamp(21px,2.2vw,30px)!important;white-space:normal!important}
+.hero p{max-width:390px!important;line-height:1.5!important}
+.hero>.sg-map-art{right:1%!important;left:auto!important;width:48%!important;height:100%!important;opacity:1!important;z-index:1!important;filter:brightness(2) saturate(1.8) drop-shadow(0 0 15px #00dfff)!important}
+.hero .live{z-index:4!important}
+@media(max-width:700px){.hero{height:210px!important;min-height:210px!important}.hero>.sg-hero-shield{left:4%!important;width:65px!important}.hero>div:not(.sg-map-art):not(.sg-hero-shield):not(.live){left:24%!important;width:72%!important}.hero>.sg-map-art{width:65%!important;opacity:.35!important}}
+</style>
+<style id="sg-dashboard-cards-final">
+@media(min-width:901px){
+.sg-sidebar{width:205px!important;min-width:205px!important}
+main{display:grid!important;width:calc(100% - 205px)!important;margin:18px 0 35px 205px!important;padding:0 22px!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:18px!important}
+header{margin:0!important;width:100%!important}
+footer{margin-left:205px!important;width:calc(100% - 205px)!important}
+}
+main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;width:100%!important}
+main>.stats>.card{min-width:0!important;min-height:125px!important;padding:20px!important;border-radius:14px!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+main>#threatOverview,main>#systemIntegrity,main>#threatModel{min-width:0!important;min-height:170px!important;padding:20px!important;border-radius:15px!important}
+main>.stats>.card,main>#threatOverview,main>#systemIntegrity,main>#threatModel{border:1px solid #27dfff!important;box-shadow:0 0 16px #00bfff33,inset 0 0 18px #00bfff12!important}
+main>.stats .stat-label{font-size:12px!important;line-height:1.5!important}
+main>.stats .stat-value{font-size:27px!important;margin:9px 0!important}
+main>.stats .stat-info{font-size:11px!important;line-height:1.5!important}
+@media(max-width:900px){main{width:calc(100% - 180px)!important;margin-left:180px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){main{width:100%!important;margin:12px 0!important;padding:12px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style>
+
+<style id="sg-network-node-final">
+#networkTopology .network-stage{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:14px!important;padding:28px 20px!important;min-height:300px!important}
+#networkTopology .network-server{min-width:180px!important;min-height:100px!important}
+#networkTopology .network-link{height:48px!important;flex-shrink:0!important}
+#networkTopology .network-nodes{width:100%!important;display:flex!important;justify-content:center!important;align-items:stretch!important;flex-wrap:wrap!important;gap:14px!important}
+#networkTopology .network-device{flex:0 1 190px!important;min-width:150px!important;min-height:65px!important;padding:15px!important;border-radius:12px!important;background:linear-gradient(145deg,#102f49,#071525)!important;border:1px solid #26bfe8!important;box-shadow:0 0 15px #00bfff22!important}
+#networkTopology .network-device strong{color:#e3f7ff!important;font-size:12px!important;overflow-wrap:anywhere!important}
+#networkTopology .network-device.online{border-color:#43e2a0!important;box-shadow:0 0 16px #43e2a044!important}
+#networkTopology .network-device.offline{border-color:#ff6478!important;box-shadow:0 0 16px #ff647833!important}
+#networkTopology .network-device.online span{color:#55efaa!important;font-weight:800!important}
+#networkTopology .network-device.offline span{color:#ff7889!important;font-weight:800!important}
+#networkTopology .network-caption{margin:8px 0 0!important}
+@media(max-width:600px){#networkTopology .network-device{flex:1 1 100%!important}}
+</style>
+<style id="sg-monitoring-panels-final">
+#activityMonitor,#deviceMonitoring{min-width:0!important;overflow:hidden!important}
+#activityMonitor .panel-head,#deviceMonitoring .panel-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;flex-wrap:wrap!important}
+#activityMonitor h3,#deviceMonitoring h3{color:#e4f8ff!important;letter-spacing:.7px!important}
+#activityMonitor table,#deviceMonitoring table{width:100%!important;border-collapse:collapse!important}
+#activityMonitor th,#activityMonitor td,#deviceMonitoring th,#deviceMonitoring td{padding:12px 10px!important;border-bottom:1px solid #1b4963!important;text-align:left!important}
+#activityMonitor th,#deviceMonitoring th{color:#55dfff!important;font-size:11px!important;letter-spacing:.8px!important}
+#activityMonitor td,#deviceMonitoring td{color:#d4eaf5!important;font-size:13px!important;overflow-wrap:anywhere!important}
+#activityMonitor tr:hover,#deviceMonitoring tr:hover{background:#0c2b40!important}
+#activityMonitor input,#deviceMonitoring input{max-width:100%!important}
+@media(max-width:700px){#activityMonitor,#deviceMonitoring{overflow-x:auto!important}#activityMonitor table,#deviceMonitoring table{min-width:480px!important}}
+</style>
+<style id="sg-footer-final">
+footer{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;min-height:65px!important;padding:18px 24px!important;margin-top:30px!important;background:linear-gradient(90deg,#071525,#0b2940,#071525)!important;border-top:1px solid #1a5975!important;color:#8edcf2!important;font-size:12px!important;letter-spacing:.5px!important;line-height:1.7!important;box-shadow:0 -5px 20px #00bfff0b!important;box-sizing:border-box!important}
+@media(max-width:900px){footer{margin-left:180px!important;width:calc(100% - 180px)!important}}
+@media(max-width:600px){footer{margin-left:0!important;width:100%!important;padding:16px!important;font-size:11px!important}}
 </style>
 </head>
 
@@ -495,7 +1103,7 @@ footer{
 
     </div>
 
-    <div class="header-right">
+    <div class="header-right"><div id="sgClock" style="color:#65dfff;font-size:12px;font-weight:600;white-space:nowrap;text-align:center;"></div>
 
         <div class="status">
             <span class="dot"></span>
@@ -510,18 +1118,20 @@ footer{
 </header>
 
 <!-- MAIN -->
+<aside class="sg-sidebar"><div class="sg-side-brand"><div class="sg-side-logo">
+<svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+<path d="M50 8L82 20V45C82 67 68 84 50 92C32 84 18 67 18 45V20L50 8Z" stroke="#39d9ff" stroke-width="7"/>
+<path d="M35 50L45 60L67 36" stroke="#39d9ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div><div><strong>SecureGuard</strong><small>SECURITY OPERATIONS CENTER</small></div></div><a href="#threatOverview"> &#9632; Dashboard</a><a href="#alertList"> &#9888; Alerts</a><a href="#loginHistoryList"> &#9719; Login History</a><a href="#userActivityList"> &#9638; Activity Monitor</a><a href="#deviceList"> &#9635; Devices</a><a href="#breachChecker">&#128269; Breach Checker</a><div class="sg-sidebar-bottom"><div class="sg-status-line"><span class="sg-status-dot"></span> SYSTEM PROTECTED</div><div class="sg-bottom-brand">SECUREGUARD <small>CYBERSECURITY OPERATIONS</small></div></div></aside>
 <main>
 
-    <section class="hero">
-
-        <div>
-            <h2>Security Operations Dashboard</h2>
+    <section class="hero"><div class="sg-map-art" aria-hidden="true"><svg viewBox="0 0 900 260" preserveAspectRatio="xMidYMid meet"><g fill="#16bce8" opacity=".22"><path d="M65 65 L110 35 165 42 195 72 180 105 145 112 130 150 95 140 82 105 55 92Z M190 150 L225 165 240 205 220 245 200 210 185 180Z M350 65 L400 35 465 42 490 65 540 58 585 82 565 112 510 105 485 135 450 125 420 150 385 115 345 105Z M440 145 L480 155 495 190 475 235 450 215 430 175Z M600 70 L655 48 720 58 770 88 745 120 690 112 665 145 625 125Z M760 175 L800 160 835 185 820 215 780 210Z"/></g><g fill="none" stroke="#28cfff" stroke-width="1.5" opacity=".45"><path d="M90 95 Q250 -15 420 95 T800 95 M120 170 Q400 20 760 170 M200 55 Q450 240 700 55"/></g><g fill="#45e5ff"><circle cx="145" cy="85" r="4"/><circle cx="430" cy="90" r="4"/><circle cx="680" cy="100" r="4"/><circle cx="490" cy="175" r="4"/></g></svg></div><div class="sg-hero-shield" aria-hidden="true"><svg viewBox="0 0 120 140"><path d="M60 8 L105 25 V62 C105 94 84 119 60 132 C36 119 15 94 15 62 V25 Z" fill="#062b45" fill-opacity=".72" stroke="#32d9ff" stroke-width="4"/><path d="M38 69 L53 84 L84 49" fill="none" stroke="#75f3ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div>
+            <h2>SecureGuard ThreatScope</h2>
             <p>Real-time monitoring of authentication and security events.</p>
         </div>
 
-        <div class="live">
-            ● LIVE MONITORING
-        </div>
+        <div class="live">LIVE MONITORING</div>
 
     </section>
 
@@ -554,7 +1164,10 @@ footer{
 
     </section>
 
-    <!-- MAIN GRID -->
+    <section class="panel" id="threatOverview"><div class="panel-head"><h3>Global Threat Level</h3><span>LIVE SECURITY STATUS</span></div><div style="padding:20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap"><div class="sg-threat-ring"><div><strong id="globalThreatLevel">ANALYZING</strong><small>THREAT LEVEL</small></div></div><div><p style="color:#9bbbd0;margin-bottom:12px">Based on detected security alerts</p><p>High severity incidents: <strong id="threatHighCount" style="color:#ff6478">0</strong></p><small style="display:block;color:#6e9bb5;margin-top:12px">LIVE THREAT ASSESSMENT</small></div></div></section>
+<section class="panel" id="systemIntegrity"><div class="panel-head"><h3>System Integrity</h3><span>DATABASE HEALTH</span></div><div style="padding:20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap"><div class="sg-integrity-core"><div class="sg-integrity-check">&#10003;</div></div><div><div id="databaseHealthStatus" style="font-size:24px;font-weight:bold;color:#ffc857">CHECKING...</div><p id="databaseHealthDetails" style="color:#9bbbd0;margin-top:9px">Checking PostgreSQL connection...</p><small style="display:block;color:#55e6a5;margin-top:12px;letter-spacing:1px">DATABASE MONITORING ACTIVE</small></div></div></section>
+<section class="panel" id="threatModel"><div class="panel-head"><h3>Predictive Threat Modeling</h3><span>ALERT SEVERITY ANALYSIS</span></div><div style="padding:20px"><div style="display:flex;justify-content:space-between;margin:12px 0">HIGH <strong id="modelHigh">0</strong></div><div style="height:10px;background:#26384b;border-radius:8px"><div id="modelHighBar" style="height:10px;width:0%;background:#ff5c70;border-radius:8px"></div></div><div style="display:flex;justify-content:space-between;margin:18px 0 12px">MEDIUM <strong id="modelMedium">0</strong></div><div style="height:10px;background:#26384b;border-radius:8px"><div id="modelMediumBar" style="height:10px;width:0%;background:#ffc857;border-radius:8px"></div></div><div style="display:flex;justify-content:space-between;margin:18px 0 12px">LOW <strong id="modelLow">0</strong></div><div style="height:10px;background:#26384b;border-radius:8px"><div id="modelLowBar" style="height:10px;width:0%;background:#42d9ff;border-radius:8px"></div></div><p style="margin-top:20px;color:#8da9c0;font-size:12px">Analysis based on detected security alerts. This is a severity summary, not an AI prediction.</p></div></section>
+<!-- MAIN GRID -->
     <section class="grid">
 
         <!-- ALERTS -->
@@ -562,7 +1175,7 @@ footer{
 
             <div class="panel-head">
                 <h3>Recent Security Alerts</h3>
-                <span>LIVE • AUTO REFRESH 5s</span>
+                <span>LIVE - AUTO REFRESH 5s</span>
             </div>
 
             <div class="alert-list" id="alertList">
@@ -571,7 +1184,10 @@ footer{
 
         </div>
 
-        <!-- SERVICES -->
+
+        <section class="panel" id="networkTopology"><h3>LIVE NETWORK TOPOLOGY</h3><div class="network-stage"><div class="network-server"><span class="network-pulse"></span><strong>SECUREGUARD SERVER</strong><small>PROTECTED CORE</small></div><div class="network-link"><span class="network-signal"></span></div><div id="networkNodes" class="network-nodes">Loading network nodes...</div><p class="network-caption">LIVE DEVICE HEARTBEAT MONITORING</p></div></section>
+
+<!-- SERVICES -->
         <div class="panel">
 
             <div class="panel-head">
@@ -582,7 +1198,7 @@ footer{
             <div class="services">
 
                 <div class="service">
-                    <div class="service-icon">◉</div>
+                    <div class="service-icon">&#128737;</div>
                     <div class="service-info">
                         <strong>Authentication Monitor</strong>
                         <small>Login activity detection</small>
@@ -591,7 +1207,7 @@ footer{
                 </div>
 
                 <div class="service">
-                    <div class="service-icon">◆</div>
+                    <div class="service-icon">&#9888;</div>
                     <div class="service-info">
                         <strong>Threat Detection</strong>
                         <small>Suspicious activity analysis</small>
@@ -600,7 +1216,7 @@ footer{
                 </div>
 
                 <div class="service">
-                    <div class="service-icon">▣</div>
+                    <div class="service-icon">&#128451;</div>
                     <div class="service-info">
                         <strong>Database</strong>
                         <small>Security event storage</small>
@@ -609,7 +1225,7 @@ footer{
                 </div>
 
                 <div class="service">
-                    <div class="service-icon">✉</div>
+                    <div class="service-icon">&#9993;</div>
                     <div class="service-info">
                         <strong>Email Notifications</strong>
                         <small>Security alert delivery</small>
@@ -674,6 +1290,7 @@ footer{
         </div>
     </section>
 
+<section class="panel" id="securityEventsSummary"><h3>Live Security Events Summary</h3><div style="padding:18px">TOTAL EVENTS: <strong id="totalSecurityEvents">0</strong><p>LATEST EVENT: <strong id="latestSecurityEvent">Waiting for activity...</strong></p></div></section>
     <!-- ACTIVITY -->
     <section class="panel activity">
         <div class="panel-head">
@@ -685,10 +1302,16 @@ footer{
         </div>
     </section>
 
+<section class="panel">
+    <h3>Device Monitoring</h3>
+    <div id="deviceList">Loading devices...</div>
+</section>
+
+<section class="panel" id="assetSummary"><h3>Connected Assets Summary</h3><div style="display:flex;justify-content:space-around;padding:20px;text-align:center;flex-wrap:wrap"><div>TOTAL DEVICES <strong id="assetTotal">0</strong></div><div>ONLINE <strong id="assetOnline">0</strong></div><div>OFFLINE <strong id="assetOffline">0</strong></div></div></section>
 </main>
 
 <footer>
-    SecureGuard • Real-Time Cybersecurity Monitoring & Alert System
+    SecureGuard | Real-Time Cybersecurity Monitoring &amp; Alert System
 </footer>
 
 
@@ -738,6 +1361,8 @@ async function loadUserActivity() {
         if (!response.ok) throw new Error("Activity API unavailable");
 
         const events = await response.json();
+        document.getElementById("totalSecurityEvents").textContent = events.length;
+        document.getElementById("latestSecurityEvent").textContent = events.length ? (events[0].event_type || events[0].details || "Activity recorded") : "No events recorded";
         list.replaceChildren();
 
         if (!events.length) {
@@ -751,16 +1376,16 @@ async function loadUserActivity() {
 
             const description = document.createElement("span");
             description.textContent = event.event_type === "possible_external_login"
-                ? "Possible external login (not confirmed) · " + (event.details || "Website unavailable")
-                : (event.details || event.event_type || "Activity") + " · " + (event.event_type || "");
+                ? "Possible external login (not confirmed) - " + (event.details || "Website unavailable")
+                : (event.details || event.event_type || "Activity");
 
             const ip = document.createElement("span");
-            ip.textContent = "IP: " + (event.ip_address || "Unavailable");
+            ip.textContent = " - IP: " + (event.ip_address || "Unavailable");
 
             const time = document.createElement("span");
-            time.textContent = event.timestamp
+            time.textContent = " - " + (event.timestamp
                 ? new Date(event.timestamp).toLocaleString()
-                : "Time unavailable";
+                : "Time unavailable");
 
             row.append(description, ip, time);
             list.appendChild(row);
@@ -803,6 +1428,19 @@ async function loadAlerts(){
         ).length;
 
         document.getElementById("highAlerts").textContent = highCount;
+        const t = document.getElementById('globalThreatLevel');
+        const c = document.getElementById('threatHighCount');
+        if (t) { t.textContent = highCount > 0 ? 'HIGH' : alerts.length > 0 ? 'GUARDED' : 'LOW'; t.style.color = highCount > 0 ? '#ff5c70' : alerts.length > 0 ? '#ffc857' : '#42d9ff'; }
+        if (c) c.textContent = highCount;
+        const mediumCount = alerts.filter(a => String(a.severity).toLowerCase() === "medium").length;
+        const lowCount = alerts.filter(a => String(a.severity).toLowerCase() === "low").length;
+        const total = Math.max(alerts.length, 1);
+        document.getElementById("modelHigh").textContent = highCount;
+        document.getElementById("modelMedium").textContent = mediumCount;
+        document.getElementById("modelLow").textContent = lowCount;
+        document.getElementById("modelHighBar").style.width = (highCount / total * 100) + "%";
+        document.getElementById("modelMediumBar").style.width = (mediumCount / total * 100) + "%";
+        document.getElementById("modelLowBar").style.width = (lowCount / total * 100) + "%";
 
         if(alerts.length === 0){
 
@@ -830,7 +1468,7 @@ async function loadAlerts(){
             const time = alert.created_at
                 ? new Date(alert.created_at).toLocaleString()
                 : "Recent";
-            detail.textContent = user + " • " + time;
+            detail.textContent = user + " - " + time;
 
             content.append(heading, detail);
 
@@ -902,9 +1540,9 @@ async function loadLoginHistory() {
                 : "Unknown time";
 
             const ip = document.createElement("span");
-            ip.textContent = item.ip_address || "Unavailable";
+            ip.textContent = " - IP: " + (item.ip_address || "Unavailable");
 
-            status.textContent += " · " + time.textContent;
+            status.textContent += " - " + time.textContent;
             row.append(status, ip);
             list.appendChild(row);
         }
@@ -1009,6 +1647,88 @@ document.getElementById("breachCheckForm")?.addEventListener("submit", async fun
     }
 });
 </script>
+
+<script>function sgUpdateClock(){const c=document.getElementById("sgClock");if(c)c.textContent=new Date().toLocaleString("en-IN",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:true});}sgUpdateClock();setInterval(sgUpdateClock,1000);</script>
+</body>
+</html>
+<!-- DEVICE MONITORING TEST -->
+
+
+<script>console.log('DEVICE SCRIPT LOADED');</script>
+<script>
+async function loadDevices() {
+    const list = document.getElementById("deviceList");
+    const token = sessionStorage.getItem("secureguard_token");
+    if (!list || !token) return;
+    try {
+        const response = await fetch("/api/devices", {
+            headers: { "Authorization": "Bearer " + token }
+        });
+        if (!response.ok) {
+            list.textContent = "Unable to load devices";
+            return;
+        }
+        const devices = await response.json();
+        const onlineCount = devices.filter(d => String(d.status).toLowerCase() === "online").length;
+        const offlineCount = devices.length - onlineCount;
+        document.getElementById("assetTotal").textContent = devices.length;
+        document.getElementById("assetOnline").textContent = onlineCount;
+        document.getElementById("assetOffline").textContent = offlineCount;
+        const nodes = document.getElementById("networkNodes");
+        if (nodes) { nodes.replaceChildren(); if (devices.length === 0) { nodes.textContent = "No registered devices"; } else { devices.forEach(device => { const node = document.createElement("div"); const status = String(device.status || "offline").toLowerCase(); node.className = "network-device " + (status === "online" ? "online" : "offline"); const name = document.createElement("strong"); name.textContent = device.device_name; const state = document.createElement("span"); state.textContent = status.toUpperCase(); node.append(name, state); nodes.appendChild(node); }); } }
+        list.replaceChildren();
+        if (devices.length === 0) {
+            list.textContent = "No registered devices found";
+            return;
+        }
+        devices.forEach(device => { const status = String(device.status || "offline").toLowerCase(); const row = document.createElement("div"); row.className = "device-card"; const icon = document.createElement("span"); icon.className = "device-icon"; icon.textContent = "\uD83D\uDCBB"; const name = document.createElement("strong"); name.textContent = device.device_name; const badge = document.createElement("span"); badge.className = "device-status " + (status === "online" ? "online" : "offline"); badge.textContent = status.toUpperCase(); row.append(icon, name, badge); list.appendChild(row); });
+    } catch (error) {
+        list.textContent = "Device loading failed";
+    }
+}
+loadDevices();
+setInterval(loadDevices, 15000);
+</script>
+
+<script>async function loadDatabaseHealth(){const s=document.getElementById('databaseHealthStatus');const d=document.getElementById('databaseHealthDetails');if(!s||!d)return;try{const r=await fetch('/api/health/db');const x=await r.json();s.textContent=x.status==='healthy'?'HEALTHY':'ERROR';s.style.color=x.status==='healthy'?'#42d9ff':'#ff5c70';d.textContent=x.status==='healthy'?'PostgreSQL database connected successfully.':'Database connection unavailable.';}catch(e){s.textContent='UNAVAILABLE';d.textContent='Unable to check database connection.';}}loadDatabaseHealth();setInterval(loadDatabaseHealth,15000);</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </body>
 </html>

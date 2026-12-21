@@ -3,3 +3,10 @@ venv/
 __pycache__/
 *.pyc
 .secureguard_test_token
+
+agent/.env
+
+*.bak
+*.dump
+*_backup.py
+dashboard_inline_check.js

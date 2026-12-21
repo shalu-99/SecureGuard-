@@ -23,4 +23,4 @@ class ActivityEventRequest(BaseModel):
 class ExternalLoginEventRequest(BaseModel):
     website: str = Field(min_length=1, max_length=253)
     details: str = Field(default="Possible external website activity; login not confirmed", max_length=500)
-    signal: str = Field(default="possible_post_login_navigation", pattern="^possible_post_login_navigation$")
+    signal: str = Field(default="possible_post_login_navigation", pattern="^(possible_post_login_navigation|possible_login_attempt)$")

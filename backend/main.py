@@ -1,4 +1,8 @@
 import requests
+import asyncio
+import secrets
+import hmac
+import hashlib
 from pydantic import EmailStr, BaseModel
 import os
 import jwt
@@ -11,7 +15,7 @@ from sqlalchemy import text
 from sqlalchemy.orm import Session
 from pathlib import Path
 
-from backend.database import engine, Base, get_db
+from backend.database import engine, Base, get_db, SessionLocal
 from backend import models
 from backend.schemas import RegisterRequest, LoginRequest, ActivityEventRequest, ExternalLoginEventRequest
 from backend.auth import hash_password, verify_password, needs_rehash
@@ -20,6 +24,9 @@ from backend.email_service import send_security_alert
 
 class BreachCheckRequest(BaseModel):
     email: EmailStr
+
+class DeviceRegisterRequest(BaseModel):
+    device_name: str
 
 app = FastAPI(title="SecureGuard API")
 
@@ -444,7 +451,7 @@ def login(
 
 
                 # Send security alert email
-                send_security_alert(
+                email_sent = send_security_alert(
 
                     user.email,
 
@@ -462,6 +469,15 @@ SecureGuard Security Team
 """
 
                 )
+
+
+                if email_sent:
+
+                    print('FAILED LOGIN ALERT EMAIL SENT')
+
+                else:
+
+                    print('FAILED LOGIN ALERT EMAIL FAILED')
 
 
         raise HTTPException(
@@ -761,7 +777,7 @@ def record_external_login(
 ):
     website = activity.website.strip().lower()
 
-    if activity.signal != "possible_post_login_navigation":
+    if activity.signal not in ("possible_login_attempt", "possible_post_login_navigation"):
         raise HTTPException(status_code=400, detail="Unsupported activity signal")
 
     if not website or "/" in website or "@" in website:
@@ -774,9 +790,9 @@ def record_external_login(
 
     event = models.SecurityEvent(
         user_id=current_user.id,
-        event_type="possible_external_login",
+        event_type=("possible_login_attempt" if activity.signal == "possible_login_attempt" else "possible_external_login"),
         ip_address=client_ip,
-        details=f"Website: {website} | {activity.details}"
+        details=f"Signal: {activity.signal} | Website: {website} | {activity.details}"
     )
 
     db.add(event)
@@ -789,3 +805,143 @@ def record_external_login(
         "website": website,
         "timestamp": event.timestamp
     }
+
+
+
+@app.post("/api/devices/register")
+def register_device(
+    data: DeviceRegisterRequest,
+    current_user: models.User = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    device_name = data.device_name.strip()
+    if not device_name or len(device_name) > 100:
+        raise HTTPException(status_code=400, detail="Invalid device name")
+    device_token = secrets.token_urlsafe(32)
+    token_hash = hashlib.sha256(device_token.encode()).hexdigest()
+    device = models.Device(
+        user_id=current_user.id,
+        device_name=device_name,
+        device_token=token_hash,
+        status="offline"
+    )
+    db.add(device)
+    db.commit()
+    db.refresh(device)
+    return {
+        "message": "Device registered successfully",
+        "device_id": device.id,
+        "device_name": device.device_name,
+        "device_token": device_token,
+        "status": device.status
+    }
+class DeviceHeartbeatRequest(BaseModel):
+    device_token: str
+
+
+@app.post("/api/devices/heartbeat")
+def device_heartbeat(
+    data: DeviceHeartbeatRequest,
+    db: Session = Depends(get_db)
+):
+    token_hash = hashlib.sha256(
+        data.device_token.encode()
+    ).hexdigest()
+
+    device = db.query(models.Device).filter(
+        models.Device.device_token == token_hash
+    ).first()
+
+    if not device:
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid device token"
+        )
+
+    device.status = "online"
+    device.last_heartbeat = datetime.now(timezone.utc)
+
+    db.commit()
+
+    return {
+        "message": "Heartbeat received",
+        "device_id": device.id,
+        "status": device.status
+    }
+
+# AUTOMATIC DEVICE OFFLINE MONITOR
+
+async def monitor_offline_devices():
+    while True:
+        db = SessionLocal()
+        try:
+            cutoff = datetime.now(timezone.utc) - timedelta(seconds=90)
+
+            devices = db.query(models.Device).filter(
+                models.Device.status == "online",
+                models.Device.last_heartbeat.isnot(None),
+                models.Device.last_heartbeat < cutoff
+            ).all()
+
+            alerts = []
+
+            for device in devices:
+                user = db.query(models.User).filter(
+                    models.User.id == device.user_id
+                ).first()
+
+                device.status = "offline"
+
+                if user:
+                    alerts.append((user.email, device.device_name))
+
+            db.commit()
+
+            for email, device_name in alerts:
+                send_security_alert(
+                    email,
+                    "SecureGuard - Device Offline Alert",
+                    f"Your device {device_name} has gone offline."
+                )
+                print("OFFLINE ALERT:", device_name)
+
+        except Exception as e:
+            db.rollback()
+            print("MONITOR ERROR:", repr(e))
+        finally:
+            db.close()
+
+        await asyncio.sleep(30)
+
+
+@app.on_event("startup")
+async def start_offline_monitor():
+    app.state.offline_task = asyncio.create_task(
+        monitor_offline_devices()
+    )
+    print("DEVICE OFFLINE MONITOR STARTED")
+
+
+@app.on_event("shutdown")
+async def stop_offline_monitor():
+    task = getattr(app.state, "offline_task", None)
+    if task:
+        task.cancel()
+@app.get("/api/devices")
+def get_my_devices(
+    current_user: models.User = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    devices = db.query(models.Device).filter(
+        models.Device.user_id == current_user.id
+    ).order_by(models.Device.id.desc()).all()
+
+    return [
+        {
+            "id": device.id,
+            "device_name": device.device_name,
+            "status": device.status,
+            "last_heartbeat": device.last_heartbeat
+        }
+        for device in devices
+    ]
