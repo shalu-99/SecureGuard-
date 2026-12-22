@@ -7,7 +7,7 @@
     "storage"
   ],
   "host_permissions": [
-    "https://secureguard-hjl9.onrender.com/*"
+    "https://secureguard-56cl.onrender.com/*"
   ],
   "background": {
     "service_worker": "background.js"

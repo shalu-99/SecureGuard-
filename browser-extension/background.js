@@ -1,6 +1,6 @@
-"use strict";
+﻿"use strict";
 
-const SECUREGUARD_API = "http://127.0.0.1:8000";
+const SECUREGUARD_API = "https://secureguard-56cl.onrender.com";
 
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     console.log("[SecureGuard] Message received:", message?.type);
